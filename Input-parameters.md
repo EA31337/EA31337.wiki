@@ -153,10 +153,10 @@ Boosting parameters are checked every hour, on the hour. This is useful for low-
 
   Applied price. It can be any of ENUM_APPLIED_PRICE enumeration values.
   
-- MA1_OpenMethod (bitwise int), valid range: 0-255.
-- MA5_OpenMethod (bitwise int), valid range: 0-255.
-- MA15_OpenMethod (bitwise int), valid range: 0-255.
-- MA30_OpenMethod (bitwise int), valid range: 0-255.
+- MA1_OpenMethod (bitwise int), valid range: 0-63.
+- MA5_OpenMethod (bitwise int), valid range: 0-63.
+- MA15_OpenMethod (bitwise int), valid range: 0-63.
+- MA30_OpenMethod (bitwise int), valid range: 0-63.
 
   Bitwise open method for each timeframe to open the trade signal. See Open Methods for more details.
 
