@@ -9,6 +9,7 @@ Welcome to the EA31337 wiki pages!
 
 ### Advanced
 
+- [[Backtesting in MT4]]
 - [[Open methods]]
 - [[Enumerations]]
 
