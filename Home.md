@@ -7,9 +7,12 @@ Welcome to the EA31337 wiki pages!
 - [[Basic params]]
 - [[Input parameters]]
 
-### Advanced
+### Backtesting
 
 - [[Backtesting in MT4]]
+
+### Advanced
+
 - [[Open methods]]
 - [[Enumerations]]
 
