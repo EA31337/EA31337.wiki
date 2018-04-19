@@ -338,7 +338,7 @@ specific period of time
 
     Sound filename to play when order is opened.
 
--   **Sound: on order close [****SoundFileAtClose]** (filename)
+-   **Sound: on order close [SoundFileAtClose]** (filename)
 
     Sound filename to play when order is closed.
 
@@ -361,7 +361,7 @@ specific period of time
 
 -   **Demo market stop level [DemoMarketStopLevel]** (int)
 
-    Value of stop level in points (MODE_STOPLEVEL). By default platform
+    Value of stop level in points (`MODE_STOPLEVEL`). By default platform
     sets 0 for demo or backtesting, therefore changing this value may
     simulate real market conditions.
 
