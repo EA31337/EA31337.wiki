@@ -3,6 +3,7 @@ Welcome to the EA31337 wiki pages!
 ### Basics
 
 - [[Intro]]
+- [[Before you start]]
 - [[Basic params]]
 - [[Input parameters]]
 
