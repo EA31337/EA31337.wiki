@@ -1,1 +1,17 @@
-Welcome to the EA31337 wiki!
+Welcome to the EA31337 wiki pages!
+
+### Basics
+
+- [[Basic params]]
+- [[Input parameters]]
+
+### Advanced
+
+- [[Open methods]]
+- [[Enumerations]]
+
+----
+
+### Contribution
+
+Feel free to propose any improvements or changes which feels right.
