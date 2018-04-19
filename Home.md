@@ -16,7 +16,16 @@ Welcome to the EA31337 wiki pages!
 - [[Open methods]]
 - [[Enumerations]]
 
-----
+### Downloads
+
+- [Release files](https://github.com/EA31337/EA31337/releases)
+
+### Support
+
+- [Raise a new issue](https://github.com/EA31337/EA31337/issues/new)
+- Join channel at [Telegram](https://t.me/EA31337) or [Gitter](https://gitter.im/EA31337/EA31337).
+
+[![Join the chat at Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/EA31337/EA31337)
 
 ### Contribution
 
