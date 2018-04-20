@@ -13,6 +13,7 @@ Welcome to the EA31337 wiki pages!
 
 ### Advanced
 
+- [[Compilation]]
 - [[Open methods]]
 - [[Enumerations]]
 
