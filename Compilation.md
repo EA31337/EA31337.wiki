@@ -1,3 +1,5 @@
+### Latest version
+
 To compile the project, follow these steps:
 
 1. Download or clone (recursively) this repository into platform's _MQL4/Experts_ folder, for example:
@@ -16,3 +18,13 @@ To compile the project, follow these steps:
 1. In some cases (different branches/versions), you may also need to clone [`EA31337-strategies`](https://github.com/EA31337/EA31337-strategies) into _src/include/EA_ folder.
 
     <sup>Note: When downloading a ZIP file, it's missing the git submodules, so you need to clone it recursively.</sup>
+
+### Specific version
+
+To compile the specific version of the project, use git to checkout the right version, e.g.:
+
+1. After cloning project recursively, run `git tag` to see all the available versions.
+2. Change the code to point to specific version, for example: `git checkout v1.076`.
+3. For version _v1.066_ and above, make sure your include files are compatible with the given version.
+
+    For example, when using symbolic links, files in include's folder should be automatically updated. Otherwise you need to copy required dependencies manually.
