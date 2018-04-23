@@ -2,7 +2,7 @@ Please trade responsively and follow the following safety hints to avoid any sur
 
 ### Basics.
 
-- Take some time to get familiar with the EA and its settings as it's not Turn-on-and-forget project.
+- Take some time to get familiar with the EA and its settings as **it is not Turn-on-and-forget robot**. Otherwise, it is like when you bought a Porsche, and it may end up in disaster when you don't know how to drive with it, no matter how good the car was.
 
 ### Risk
 
