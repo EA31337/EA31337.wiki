@@ -11,6 +11,10 @@ Welcome to the EA31337 wiki pages!
 
 - [[Backtesting in MT4]]
 
+### Backtesting
+
+- [[Optimization hints]]
+
 ### Advanced
 
 - [[Compilation]]
