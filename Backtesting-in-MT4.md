@@ -11,8 +11,8 @@ You need at least 5GB of free space on the drive.
 
 Here are the steps to perform backtesting of the EA in MetaTrader4 on Windows:
 
-1. Go to https://github.com/FX31337 and select historical data from the list for a symbol (e.g. [`FX-BT-Data-EURUSD-DS`](https://github.com/FX31337/FX-BT-Data-EURUSD-DS)).
-1. On _historical data_ page, click on releases tab and select the year (e.g. [`2017`](https://github.com/FX31337/FX-BT-Data-EURUSD-DS/releases/tag/2017)).
+1. Go to https://github.com/FX-Data and select historical data from the list for a symbol (e.g. [`FX-Data-EURUSD-DS`](https://github.com/FX-Data/FX-Data-EURUSD-DS)).
+1. On _historical data_ page, click on releases tab and select the year (e.g. [`2017`](https://github.com/FX-Data/FX-Data-EURUSD-DS/tree/2017)).
 1. Download all `.gz` files from the list for the given year and timeframes (mainly `hst.gz` and `fxt.gz`).
 
     <sup>Notes: Last two source code files can be ignored. You may use [_Linkclump_ Chrome extension](https://chrome.google.com/webstore/detail/linkclump/lfpjkncokllnfokkgpkobnkbkmelfefj) for easier multiple selections.</sup>
