@@ -11,7 +11,7 @@ You need at least 5GB of free space on the drive.
 
 ## Manual method
 
-Here are the steps to perform backtesting of the EA in MetaTrader4 on Windows:
+Here are the steps to perform backtesting of the EA in MetaTrader 4 on Windows:
 
 1. In order to download backtest dataset files, go to https://github.com/FX-Data, select historical data from the list for a symbol (such as [`FX-Data-EURUSD-DS`](https://github.com/FX-Data/FX-Data-EURUSD-DS)).
 1. On the repo page, click on _releases_ tab and choose the year (e.g. [`2017`](https://github.com/FX-Data/FX-Data-EURUSD-DS/releases/tag/2017)).
@@ -46,9 +46,9 @@ Here are the steps to perform backtesting of the EA in MetaTrader4 on Windows:
 1. Configure the settings as suggested below and hit Start.
 
     - Select _EA_ and _Symbol_ (according to downloaded files such as `EURUSD`). Set Model to _Every tick_.
-    - _Use date_ according to the downloaded period (or shorter), otherwise, you'll get the data error.
-    - Suggested Period is M30. For Spread, ideally, use 10.
-    - Expert properties use the default one unless you want to adjust or optimize it.
+    - _Use date_ according to the downloaded period (or shorter).
+    - Suggested Period is M30. For Spread, ideally, use between 10 and 20 points.
+    - For _Expert properties_ use the default one unless you want to adjust or optimize it.
 
 1. While running, check the progress by changing the tabs (_Results_, _Graph_ or _Journal_ for a log).
 1. When finish, check the _Report_ for the results.
