@@ -47,7 +47,8 @@ Here are the steps to perform backtesting of the EA in MetaTrader 4 on Windows:
 
     - Select _EA_ and _Symbol_ (according to downloaded files such as `EURUSD`). Set Model to _Every tick_.
     - _Use date_ according to the downloaded period (or shorter).
-    - Suggested Period is M30. For Spread, ideally, use between 10 and 20 points.
+    - Suggested Period is M15 or M30, but any other should work as well the same way.
+    - For Spread, ideally, use between 10 and 20 points.
     - For _Expert properties_ use the default one unless you want to adjust or optimize it.
 
 1. While running, check the progress by changing the tabs (_Results_, _Graph_ or _Journal_ for a log).
