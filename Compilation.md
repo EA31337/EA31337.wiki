@@ -68,3 +68,9 @@ To compile the specific version of the project, use git to checkout the right ve
 3. For version _v1.066_ and above, make sure your include files are compatible with the given version.
 
     For example, when using symbolic links, files in include's folder should be automatically updated. Otherwise you need to copy required dependencies manually.
+
+## Troubleshooting
+
+> '=' - object required or structure have objects and cannot be copied
+
+This is the platform bug. Please upgrade MetaEditor 5 to at least build 1745. If you can't find it, copy it from MetaTrader 5.
