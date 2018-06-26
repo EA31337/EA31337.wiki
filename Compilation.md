@@ -1,11 +1,51 @@
-### Latest version
+# Compilation for Windows
+
+## Requirements
+
+- Download and install MetaEditor (part of [MetaTrader](https://www.metatrader5.com/) platform).
+- Download and install [Git client](https://git-scm.com/download) (alternatively [GitHub Desktop](https://desktop.github.com/) app).
+
+## Steps
+
+### Method using Git GUI
 
 To compile the project, follow these steps:
+
+1. Open MetaEditor.
+2. Select _Experts_ folder and choose _Open Folder_ from the context menu.
+3. Once the folder is opened in _File Explorer_, open context menu and select _Git GUI Here_.
+4. In _Git GUI_, choose _Clone Existing Repository_ and set <https://github.com/EA31337/EA31337> as _Source Location_ and _EA31337_ as _Target_.
+5. After Cloning, to checkout specific version, in _Git GUI_ select _Branch_ menu and _Checkout..._, then tick _Tag_ and select the version.
+6. Switch to _MetaEditor_ app, and open _Experts/EA31337/src/EA31337.mq4_, and compile.
+7. Depending on the version, you need to copy some folders from _src/include_ (e.g. `EA31337` and `EA31337-classes`) into _Include_ folder. Alternative open _Include_ folder and clone from <https://github.com/EA31337/EA31337-classes> as _EA31337-classes_ (similar as above).
+8. Now open _EA31337.mq4_ file and compile.
+
+### Method using Git Bash
+
+1. Open MetaEditor.
+2. Select _Experts_ folder and choose _Open Folder_ from the context menu.
+3. In opened folder, select _Git Bash Here_ and type:
+
+        git clone --recursive https://github.com/EA31337/EA31337
+
+4. Now go to _Include_ folder (same level as _Experts_), open _Git Bash_ and type:
+
+        git clone https://github.com/EA31337/EA31337-classes
+
+5. Also, make the following symbolic link by typing (so both folders are in sync while changing):
+
+        ln -vs ../Experts/EA31337/src/include/EA31337 .
+
+6. Now open _Experts/EA31337/src/EA31337.mq4_ and compile.
+
+
+### General method
+
+To compile the project, you need to
 
 1. Download or clone (recursively) this repository into platform's _MQL4/Experts_ folder, for example:
 
         git clone --recurse-submodules https://github.com/EA31337/EA31337.git
-
 
     <sup>Note: To open that folder, run platform and select *File, Open Data Folder* from the menu.</sup>
 
@@ -19,12 +59,12 @@ To compile the project, follow these steps:
 
     <sup>Note: When downloading a ZIP file, it's missing the git submodules, so you need to clone it recursively.</sup>
 
-### Specific version
+### Compiling specific version
 
 To compile the specific version of the project, use git to checkout the right version, e.g.:
 
 1. After cloning project recursively, run `git tag` to see all the available versions.
-2. Change the code to point to specific version, for example: `git checkout v1.076`.
+2. Change the code to point to the specific version, for example: `git checkout v1.076`.
 3. For version _v1.066_ and above, make sure your include files are compatible with the given version.
 
     For example, when using symbolic links, files in include's folder should be automatically updated. Otherwise you need to copy required dependencies manually.
