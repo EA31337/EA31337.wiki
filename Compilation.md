@@ -12,7 +12,7 @@
 To compile the project, follow these steps:
 
 1. Open MetaEditor.
-2. Select _Experts_ folder and choose _Open Folder_ from the context menu.
+2. Open _Experts_ folder in _File Explorer_. In MT4 or MT5 you can do that from _File_ menu, then choose _Open Data Folder_ and enter _MQL?/Experts_ folder. In MT5, you can also select _Experts_ folder and choose _Open Folder_ from the context menu.
 3. Once the folder is opened in _File Explorer_, open context menu and select _Git GUI Here_.
 4. In _Git GUI_, choose _Clone Existing Repository_ and set <https://github.com/EA31337/EA31337> as _Source Location_ and _EA31337_ as _Target_.
 5. After Cloning, to checkout specific version, in _Git GUI_ select _Branch_ menu and _Checkout..._, then tick _Tag_ and select the version.
