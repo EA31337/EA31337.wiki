@@ -1,46 +1,48 @@
+# Windows
+
 ## Requirements
 
 The following applications are required to be installed on your Windows PC:
 
 - MetaTrader 4 platform - can be found on your broker website (e.g. [XM](https://www.xm.co.uk/mt4)).
-- Install [7-Zip](http://www.7-zip.org/).
+- Install [7-Zip](http://www.7-zip.org/) or similar file archiver.
 
 You need at least 5GB of free space on the drive.
 
-## Steps for Windows OS
+## Manual method
 
 Here are the steps to perform backtesting of the EA in MetaTrader4 on Windows:
 
-1. Go to https://github.com/FX-Data and select historical data from the list for a symbol (e.g. [`FX-Data-EURUSD-DS`](https://github.com/FX-Data/FX-Data-EURUSD-DS)).
-1. On _historical data_ page, click on releases tab and select the year (e.g. [`2017`](https://github.com/FX-Data/FX-Data-EURUSD-DS/tree/2017)).
-1. Download all `.gz` files from the list for the given year and timeframes (mainly `hst.gz` and `fxt.gz`).
+1. In order to download backtest dataset files, go to https://github.com/FX-Data, select historical data from the list for a symbol (such as [`FX-Data-EURUSD-DS`](https://github.com/FX-Data/FX-Data-EURUSD-DS)).
+1. On the repo page, click on _releases_ tab and choose the year (e.g. [`2017`](https://github.com/FX-Data/FX-Data-EURUSD-DS/releases/tag/2017)).
+1. Download all HST files (ending with `hst.gz`) from the list (consisting [OHLC data](https://en.wikipedia.org/wiki/Open-high-low-close_chart) for each timeframe indicated by minutes).
+1. Download at least one FXT file (ending with `fxt.gz`) consisting tick data from the list. Ideally associated with the timeframe which you're going to use for testing. If you're not sure, choose `XXXYYY1_0.fxt.gz`, as it's going to be converted automatically for the right timeframe by the platform.
 
-    <sup>Notes: Last two source code files can be ignored. You may use [_Linkclump_ Chrome extension](https://chrome.google.com/webstore/detail/linkclump/lfpjkncokllnfokkgpkobnkbkmelfefj) for easier multiple selections.</sup>
+    <sup>Notes: You may use [_Linkclump_ Chrome extension](https://chrome.google.com/webstore/detail/linkclump/lfpjkncokllnfokkgpkobnkbkmelfefj) for easier multiple selection of the files.</sup>
 
 1. When finished, open containing folder with the files.
-1. Select all files with `hst.gz` extension, right click of the mouse and select _7-Zip_ and _Extract Here_ from the context menu.
+1. Extract all files (with `.gz` extension). E.g. by selecting, then choosing _7-Zip_ (or similar tool) from the context menu (right click of the mouse) and _Extract Here_ from the context menu.
 
-    <sup>Note: If _7-Zip_ is not present, make sure you install it first. Above step should extract compressed files (two types: FXT - tick data, HST - timeframe data).</sup>
+    <sup>Note: If _7-Zip_ is not present, make sure you install it first.</sup>
 
-1. Do the same for the files with `fxt.gz` extension, however, you can only choose one file such as `XXXXXX1_0.fxt.gz`, otherwise, each file would require 1G of space.
+1. Locate and open the platform data folder.
 
-    <sup>Note: The number in the filename means the timeframe in minutes. You need only one FXT file, but all HST.</sup>
-1. Run the platform and select from the application menu: _File_, _Open Data Folder_ (leave the folder window open).
-1. Quit the platform in order to avoid altering any existing files while moving them.
-1. Now move all extracted HST files under `history/default` data folder (replace or remove any existing HST files).
+    <sup>For example by running the MetaTrader terminal and select from the application menu: _File_, _Open Data Folder_ (leave the folder window open). Then quit the platform in order to avoid altering any existing files while moving them.</sup>
 
-    <sup>Note: For easier selection, sort by _Type_. If you've multiple profiles setup in your platform, replace `default` with name of your profile.</sup>
+1. Now move all previously extracted HST files (`.hst`) to the `history/default` folder (replace/remove any existing files if required).
 
-1. Remove any existing FXT files under `tester/history` data folder, then extract all FXT files to that folder.
+    <sup>Note: For easier selection, you may sort by _Type_. If you've multiple profiles setup in your platform, use your profile name instead of `default`.</sup>
 
-    <sup>Note: In case your tick or timeframe data files gets polluted with your broker data by the platform while online, you may need to replace the files again.</sup>
+1. Same way move all previously extracted FXT files to the `tester/history` folder (e.g. Cut and Paste).
+
+    <sup>Note: In case your tick or timeframe data files gets polluted with your broker data while platform running and it's online, you may need to replace the files again.</sup>
 
 1. Run the platform.
-1. You can verify the existence of your tick data and its period by selecting _File_ and _Open Offline_ from the menu.
+1. _Open Offline_ chart from _File_ menu to verify the existence and correct period of your tick data.
 
-    <sup>Note: To delete the existing historical data, you need to find the corresponding FXT files (in `tester/history`), then remove and copy them again.</sup>
+    <sup>Note: If not correct, you need to delete the existing FXT files from `tester/history` folder and copy/move the files again</sup>
 
-1. Open _Strategy Tester_ from the _View_ menu (Control+R).
+1. Open _Strategy Tester_ from the _View_ menu (<kbd>Control</kbd>+<kbd>R</kbd>).
 1. Configure the settings as suggested below and hit Start.
 
     - Select _EA_ and _Symbol_ (according to downloaded files such as `EURUSD`). Set Model to _Every tick_.
