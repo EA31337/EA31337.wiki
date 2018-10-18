@@ -9,6 +9,7 @@ Welcome to the EA31337 wiki pages!
 
 ### Backtesting
 
+- [[Backtesting using Docker]]
 - [[Backtesting in MT4]]
 
 ### Optimization
