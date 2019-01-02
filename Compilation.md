@@ -11,14 +11,16 @@
 
 To compile the project, follow these steps:
 
-1. Open MetaEditor.
-2. Open _Experts_ folder in _File Explorer_. In MT4 or MT5 you can do that from _File_ menu, then choose _Open Data Folder_ and enter _MQL?/Experts_ folder. In MT5, you can also select _Experts_ folder and choose _Open Folder_ from the context menu.
-3. Once the folder is opened in _File Explorer_, open context menu and select _Git GUI Here_.
-4. In _Git GUI_, choose _Clone Existing Repository_ and set <https://github.com/EA31337/EA31337> as _Source Location_ and _EA31337_ as _Target_.
-5. After Cloning, to checkout specific version, in _Git GUI_ select _Branch_ menu and _Checkout..._, then tick _Tag_ and select the version.
+1. Open _MetaEditor_.
+2. Open _Experts_ folder in _File Explorer_. You can do that from _File_ menu, then choose _Open Data Folder_ and enter _MQL?/Experts_ folder, or by selecting _Experts_ folder and choose _Open Folder_ from the context menu.
+3. Once the folder is opened in _File Explorer_, open context menu and select _Git GUI Here_ (assuming you've installed Git client, as per above _Requirements_).
+4. In _Git GUI_, choose _Clone Existing Repository_ and type `https://github.com/EA31337/EA31337` as a _Source Location_ and `EA31337` as a _Target Directory_.
+5. After Cloning, to checkout specific version, in _Git GUI_ select _Branch_ menu and _Checkout..._, then select _Tag_ and choose the version to checkout.
 6. Switch to _MetaEditor_ app, and open _Experts/EA31337/src/EA31337.mq4_, and compile.
-7. Depending on the version, you need to copy some folders from _src/include_ (e.g. `EA31337` and `EA31337-classes`) into _Include_ folder. Alternative open _Include_ folder and clone from <https://github.com/EA31337/EA31337-classes> as _EA31337-classes_ (similar as above).
-8. Now open _EA31337.mq4_ file and compile.
+
+    <sup>Note: For older versions (<v1.076), if you've missing include files, you need to copy some folders from _src/include_ (e.g. `EA31337` and `EA31337-classes`) into _Include_ folder. Alternative open _Include_ folder and clone from `https://github.com/EA31337/EA31337-classes` as `EA31337-classes` (similar as above).</sup>
+
+7. If you've got any problems, check _Troubleshooting_ section below, raise an issue, or ask at [@EA31337](https://t.me/EA31337).
 
 ### Method using Git Bash
 
@@ -32,12 +34,13 @@ To compile the project, follow these steps:
 
         git clone https://github.com/EA31337/EA31337-classes
 
-5. Also, make the following symbolic link by typing (so both folders are in sync while changing):
+5. For older versions below v1.076, make the following symbolic link by typing (so both folders are in sync while changing):
 
         ln -vs ../Experts/EA31337/src/include/EA31337 .
 
 6. Now open _Experts/EA31337/src/EA31337.mq4_ and compile.
 
+7. If you've got any problems, check _Troubleshooting_ section below, raise an issue, or ask at [@EA31337](https://t.me/EA31337).
 
 ### General method
 
