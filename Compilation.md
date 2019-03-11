@@ -15,7 +15,7 @@ To compile the project, follow these steps:
 2. Open _Experts_ folder in _File Explorer_. You can do that from _File_ menu, then choose _Open Data Folder_ and enter _MQL?/Experts_ folder, or by selecting _Experts_ folder and choose _Open Folder_ from the context menu.
 3. Once the folder is opened in _File Explorer_, open context menu and select _Git GUI Here_ (assuming you've installed Git client, as per above _Requirements_).
 4. In _Git GUI_, choose _Clone Existing Repository_ and type `https://github.com/EA31337/EA31337` as a _Source Location_ and `EA31337` as a _Target Directory_.
-5. After Cloning, to checkout specific version, in _Git GUI_ select _Branch_ menu and _Checkout..._, then select _Tag_ and choose the version to checkout.
+5. After Cloning, to checkout specific version, in _Git GUI_ select _Branch_ menu and _Checkout..._, then select _Tag_ and choose the version to checkout. The latest development version is in `master` branch.
 6. Switch to _MetaEditor_ app, and open _Experts/EA31337/src/EA31337.mq4_, and compile.
 
     <sup>Note: For older versions (<v1.076), if you've missing include files, you need to copy some folders from _src/include_ (e.g. `EA31337` and `EA31337-classes`) into _Include_ folder. Alternative open _Include_ folder and clone from `https://github.com/EA31337/EA31337-classes` as `EA31337-classes` (similar as above).</sup>
