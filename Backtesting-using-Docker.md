@@ -20,13 +20,15 @@ After running above command, the results should be printed on the terminal scree
 
 ### Backtesting EA31337
 
-    docker run ea31337/ea-tester run_backtest -v -e https://github.com/EA31337/EA31337/releases/download/v1.072/EA31337-Lite-Backtest-v1.072.ex4
+    docker run ea31337/ea-tester:EURUSD-2018-DS run_backtest -v -e https://github.com/EA31337/EA31337/releases/download/v1.076/EA31337-Lite-v1.076.ex4
+
+Here is the visual demo:
+
+[![asciicast](https://asciinema.org/a/233268.svg)](https://asciinema.org/a/233268)
 
 #### Backtesting specific version
 
-1. Go to [release page](https://github.com/EA31337/EA31337/releases) and copy the link to `.ex4` file which you'd like to test.
-
-
+1. Go to [release page](https://github.com/EA31337/EA31337/releases) and copy the link to `.ex4` file which you'd like to test, then follow above method by altering the command.
 
 ## Notes
 
