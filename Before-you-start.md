@@ -31,5 +31,5 @@ Please trade responsively and follow the following safety hints to avoid any sur
 - **Use a broker which supports micro lots** (such as 0.01 for 5 digit precision pairs). According to backtest results, when using 0.1 as minimum lot size, you'll get more losses, because EA will not have enough flexibility of trades to learn about the market condition and the success rates (even with 100k accounts).
 - **Do not use EA in accounts with spreads above 20 points** without proper backtesting or optimization.
 - **The higher your leverage is, the higher the risk/reward.** So if your account's leverage is higher than 1:100, expect much higher risk, otherwise lower your leverage. For example, if your leverage is 1:200, you can double the profit, but conversely, you would also lose twice as much.
-- Do not use brokers which does not allow hedging positions. Otherwise, it won't work.
+- Note that not all brokers allow hedging. **If your broker doesn't support hedging, EA won't work.**
 - Be aware of scam brokers. Always check your broker at [FPA](http://www.forexpeacearmy.com/).
