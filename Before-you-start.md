@@ -14,15 +14,19 @@ Please trade responsively and follow the following safety hints to avoid any sur
 - **The backtest results can't predict the future prices**, these are just for the reference. It demonstrates how EA manages the risk and adjust to market conditions in general.
 - **Backtest results can vary depending on your account features** (leverage, deposit/equity/credit), as well as on the broker's market parameters such as pair, differences in tick data prices, spread, lot sizes, free/required margin for one lot and so on.
 - _Lite_ version of EA has been backtested with flat spread 10. **The higher spread, more losses can generate.** Please be aware, that **during high market volatility, some broker can increase spreads significantly** which can generate more losses, than profits. **Optimal spread is 10 or below**, maximum spread to trade with is around 20. **If your spread is higher than 20, EA will generate more losses** than profits.
-- For backtesting, preferable timeframe is M30 or M15 as for workaround to bypass MT4 platform limitations, where not all timeframes are activated (this is fine for real-time trading).
+- For backtesting, preferable timeframe is M30 or M15 as for workaround to bypass MT4 platform limitations, where not all timeframes are activated (although this limit doesn't seems to apply when using for real-time trading).
 - When backtest results aren't good, check whether you're using reliable method, otherwise consider running optimization.
-- Note that, the proper backtesting/optimization isn't easy task. If your method is not reliable, then you're optimizing EA on the wrong assumptions.
+- Note that, the proper backtesting/optimization isn't easy task. If your method is not reliable, then you're optimizing EA on the wrong assumptions (testing on the wrong data, conditions or configuration).
 - Check [[Backtesting|Home#backtesting]] docs for further details.
 
-### Trading
+### Real-time trading
 
 - **Profits cannot be guaranteed.** The best is to test EA on the demo account at least for few weeks or so, to check whether it works for you or not. Only progress to live, when you're happy with the results.
-- On real-time trading, you can place EA on any timeframe, it should not matter as EA reads data independently of the current chart (as far all timeframes are active).
+- On real-time trading, you can place EA on any timeframe, it should not matter as EA reads data independently of the current chart (as far as all timeframes are active).
+- Make sure that EA is running constantly (24h/5d) and the network connection is good. Therefore, it's recommended to run it on VPS.
+- **Don't restart EA too often**, as it can affect the overall performance. It resets the statistics (e.g. success rates of the strategies, which are one of main advantages of this EA).
+- **Don't mix multiple EAs on the same account or on multiple pairs.** Despite EA can load its own existing orders without issue (based on its magic numbers), mixing it with other EA can still affect the overall performance, since its strategy can rely on the account equity or free margin left (it can affect account statistics such as detecting profitable days/weeks which can execute wrong conditional actions). Basically when another EA gets your account into losing state, this EA will "think" it's doing something wrong, and can take some unnecessary actions.
+- **It's strongly recommended to run EA on EURUSD pair only.** Unless you did optimization work to work on other pairs, or you're running it on the demo account.
 
 ### Broker
 
