@@ -26,7 +26,7 @@ Please trade responsively and follow the following safety hints to avoid any sur
 - Make sure that EA is running constantly (24h/5d) and the network connection is good. Therefore, it's recommended to run it on VPS.
 - **Don't restart EA too often**, as it can affect the overall performance. It resets the statistics (e.g. success rates of the strategies, which are one of main advantages of this EA).
 - **Don't mix multiple EAs on the same account or on multiple pairs.** Despite EA can load its own existing orders without issue (based on its magic numbers), mixing it with other EA can still affect the overall performance, since its strategy can rely on the account equity or free margin left (it can affect account statistics such as detecting profitable days/weeks which can execute wrong conditional actions). Basically when another EA gets your account into losing state, this EA will "think" it's doing something wrong, and can take some unnecessary actions.
-- **It's strongly recommended to run EA on EURUSD pair only.** Unless you did optimization work to work on other pairs, or you're running it on the demo account.
+- **It's strongly recommended to run EA on EURUSD pair only.** Unless you did successful optimisation work to perform on other pairs, or you're running it on the demo account.
 
 ### Broker
 
