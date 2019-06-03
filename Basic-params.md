@@ -238,20 +238,20 @@ specific period of time
 
     Lot multiplier boosting factor for the most profitable monthly strategy.
 
--   **Divider for the worse daily
-    strategy [WorseDailyStrategyDividerFactor]** (set 1.0 for default)
+-   **Multiplier for the worse daily
+    strategy [WorseDailyStrategyMultiplierFactor]** (set 1.0 for default)
 
-    Lot divider factor for the worse daily strategy.
+    Lot multiplier factor for the worse daily strategy.
 
--   **Divider for the worse weekly
-    strategy [WorseWeeklyStrategyDividerFactor]** (set 1.0 for default)
+-   **Multiplier for the worse weekly
+    strategy [WorseWeeklyStrategyMultiplierFactor]** (set 1.0 for default)
 
-    Lot divider factor for the worse weekly strategy.
+    Lot multiplier factor for the worse weekly strategy.
 
--   **Divider for the worse monthly
-    strategy [WorseMonthlyStrategyDividerFactor]** (set 1.0 for default)
+-   **Multiplier for the worse monthly
+    strategy [WorseMonthlyStrategyMultiplierFactor]** (set 1.0 for default)
 
-    Lot divider factor for the worse monthly strategy.
+    Lot multiplier factor for the worse monthly strategy.
 
 ### Conditions & Actions
 
