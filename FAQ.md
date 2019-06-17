@@ -1,5 +1,9 @@
 ## FAQ: Frequently Asked Questions
 
+### Usage
+
+* [What is the difference between Advanced and Rider?](https://github.com/EA31337/EA31337/issues/113)
+
 ### Backtesting
 
 * [How to change leverage for backtesting?](https://github.com/EA31337/EA31337/issues/133)
@@ -7,11 +11,23 @@
 * [How to run backtest with another currency pair with Docker?](https://github.com/EA31337/EA31337/issues/130)
 * [Do you have a config file that I can use?](https://github.com/EA31337/EA31337/issues/129)
 
+### Optimization
+
+* [Results have been discarded as insignificant](https://github.com/EA31337/EA31337/issues/114)
+
+### Technical
+
+* [How trade conditions work (e.g. Trade_WPR)?](https://github.com/EA31337/EA31337/issues/116)
+* [How lot size is calculated?](https://github.com/EA31337/EA31337/issues/50)
+
+### Troubleshooting
+
+* [Error: TradeAllowed: Trade is not allowed at the moment, check the settings!](https://github.com/EA31337/EA31337/issues/131)
+
 ### Social
 
 * [Do you have a Telegram group or any other social platform?](https://github.com/EA31337/EA31337/issues/134)
-* [What is the difference between Advanced and Rider?](https://github.com/EA31337/EA31337/issues/113)
 
 ### Other
 
-* [and more](https://github.com/EA31337/EA31337/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3Aquestion).
+* [and more](https://github.com/EA31337/EA31337/issues?q=is%3Aissue+label%3Aquestion+label%3AFAQ).
