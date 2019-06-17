@@ -7,6 +7,7 @@ Welcome to the EA31337 wiki pages!
 - [[Installation]]
 - [[Basic params]]
 - [[Input parameters]]
+- [[FAQ: Frequently Asked Questions|FAQ]]
 
 ### Backtesting
 
