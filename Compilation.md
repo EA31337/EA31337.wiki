@@ -12,13 +12,13 @@
 To compile the project, follow these steps:
 
 1. Open _MetaEditor_.
-2. Open _Experts_ folder in _File Explorer_. You can do that from _File_ menu, then choose _Open Data Folder_ and enter _MQL?/Experts_ folder, or by selecting _Experts_ folder and choose _Open Folder_ from the context menu.
-3. Once the folder is opened in _File Explorer_, open context menu and select _Git GUI Here_ (assuming you've installed Git client, as per above _Requirements_).
-4. In _Git GUI_, choose _Clone Existing Repository_ and type `https://github.com/EA31337/EA31337` as a _Source Location_ and `EA31337` as a _Target Directory_.
-5. After Cloning, to checkout specific version, in _Git GUI_ select _Branch_ menu and _Checkout..._, then select _Tag_ and choose the version to checkout. The latest development version is in `master` branch.
-6. Switch to _MetaEditor_ app, and open _Experts/EA31337/src/EA31337.mq4_, and compile.
+2. Open _Experts_ folder in _File Explorer_. You can do that from _File_ menu, then choose _Open Data Folder_ and enter _MQL?/Experts_ folder, or by selecting _Experts_ folder and choose _Open Folder_ from the contextual menu.
+3. Once the folder is opened in _File Explorer_, open contextual menu and select _Git GUI Here_ (assuming you've installed Git client, as per above _Requirements_).
+4. In _Git GUI_, choose _Clone Existing Repository_ and type `https://github.com/EA31337/EA31337` as a _Source Location_ and `EA31337` (you can choose a different name) as a _Target Directory_, then _Clone_ it.
+5. After Cloning, to checkout the specific version, in _Git GUI_ select _Branch_ menu and _Checkout..._, then select _Tag_ and choose the version to checkout. For the latest development version, choose `master` branch.
+6. Go back to _MetaEditor_ app, and open _Experts/EA31337/src/EA31337.mq4_, then _Compile_.
 
-    <sup>Note: For older versions (<v1.076), if you've missing include files, you need to copy some folders from _src/include_ (e.g. `EA31337` and `EA31337-classes`) into _Include_ folder. Alternative open _Include_ folder and clone from `https://github.com/EA31337/EA31337-classes` as `EA31337-classes` (similar as above).</sup>
+    <sup>Note: For older versions (<v1.076), you also need to clone `https://github.com/EA31337/EA31337-classes` repository into _MQL?/Include_ folder (similar as above). Make sure you checkout the same version for both repositories.</sup>
 
 7. If you've got any problems, check _Troubleshooting_ section below, raise an issue, or ask at [@EA31337](https://t.me/EA31337).
 
