@@ -14,13 +14,13 @@ Each backtesting is achieved by running `docker` command followed by the contain
 
 For example:
 
-    docker run ea31337/ea-tester run_backtest -e MACD -v
+    docker run ea31337/ea-tester run_backtest -e TestEnvelopes -v
 
 After running above command, the results should be printed on the terminal screen.
 
 ### Backtesting EA31337
 
-    docker run ea31337/ea-tester:EURUSD-2018-DS run_backtest -v -e https://github.com/EA31337/EA31337/releases/download/v1.076/EA31337-Lite-v1.076.ex4
+    docker run ea31337/ea-tester:EURUSD-2019-DS run_backtest -v -e https://github.com/EA31337/EA31337/releases/download/v1.079/EA31337-Lite-v1.079.ex4
 
 Here is the visual demo:
 
