@@ -27,7 +27,5 @@
 
     a. In *Common* tab: *Allow live trading* & *Allow DLL imports*;
 
-    b. In *Inputs* tab, please enter your *E-Mail* and *License* by clicking on *Value* column and confirming by *Tab* or *Enter*;
-
 1. Now you should have smiley face in the upper right hand corner of your chart which means your EA is up and running, otherwise if your EA is reporting invalid parameters, please repeat steps 5-6.
 1. You can enable or disable EA at any time by clicking AutoTrading button in upper bar.
