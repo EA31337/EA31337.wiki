@@ -7,14 +7,14 @@ Please trade responsively and follow the following safety hints to avoid any sur
 ### Risk
 
 - Never increase any lots or risk criteria if your trading is going well as EA will do that gradually as your balance increases.
-- Always backtest the current settings for few weeks or so before using them in the real trading.
+- Always backtest the current settings for few weeks or so before using them in real trading.
 
 ### Backtesting & optimization
 
-- **The backtest results can't predict the future prices**, these are just for the reference. It demonstrates how EA manages the risk and adjust to market conditions in general.
+- **The backtest results can't predict the future prices**, these are just for the reference. It demonstrates how EA manages the risk and adjust to different market conditions in general.
 - **Backtest results can vary depending on your account features** (such as account leverage and available deposit/equity/credit), as well as on the broker's and symbol's parameters such as pair (e.g. EURUSD), differences in tick data prices, spread/commissions, supported contract/lot sizes (preferably micro accounts), minimum stop loss levels, free/required margin for one lot and so on.
-- _Lite_ version of EA has been backtested with flat spread 10 using a 5-digit EURUSD pair (equivalent to 1 point spread for a 4-digit pair). **The higher spread, more losses can generate.** Please be aware, that **during high market volatility, some broker can increase spreads significantly** which can generate more losses, than profits. **Optimal spread is 10 or below**, maximum spread to trade with is around 20. **If your spread is higher than 20, EA will generate more losses** than profits.
-- For backtesting, the preferable timeframe is M30 or M15 as for workaround to bypass MT4 platform limitations, where not all timeframes are activated (although this limit doesn't seem to apply when using for real-time trading).
+- EA has been backtested with flat spread 10 using a 5-digit EURUSD pair (equivalent to 1 point spread for a 4-digit pair). **The higher spread, more losses can generate.** Please be aware, that **during high market volatility, some broker can increase spreads significantly** which can generate more losses, than profits. **Optimal spread is 10 or below**, maximum spread to trade with is around 20. **If your spread is higher than 20, EA will generate more losses** than profits.
+- For backtesting, the preferable timeframe is M1 to process more bars.
 - When backtest results aren't good, check whether you're using a reliable method, otherwise consider running optimization.
 - Note that, the proper backtesting/optimization isn't an easy task. If your method is not reliable, then you're optimizing EA on the wrong assumptions (testing on the wrong data, conditions or configuration).
 - Check [[Backtesting|Home#backtesting]] docs for further details.
