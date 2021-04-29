@@ -5,7 +5,6 @@ Welcome to the EA31337 wiki pages!
 - [[Intro]]
 - [[Before you start]]
 - [[Installation]]
-- [[Basic params]]
 - [[Input parameters]]
 - [[FAQ: Frequently Asked Questions|FAQ]]
 
@@ -21,8 +20,6 @@ Welcome to the EA31337 wiki pages!
 ### Advanced
 
 - [[Compilation]]
-- [[Open methods]]
-- [[Enumerations]]
 
 ### Downloads
 
