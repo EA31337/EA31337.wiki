@@ -27,7 +27,8 @@ Welcome to the EA31337 wiki pages!
 
 ### Support
 
-- [Raise a new issue](https://github.com/EA31337/EA31337/issues/new)
+- [Discussions](https://github.com/EA31337/EA31337/discussions)
+- [Issues](https://github.com/EA31337/EA31337/issues)
 
 ### Contribution
 
