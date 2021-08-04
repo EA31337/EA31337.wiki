@@ -8,7 +8,8 @@ The EA provides the following basic input parameters.
 The following common parameters are shared across all versions.
 
 -   *Strategy on M(X)* (enum) - Activates the selected strategy on the given timeframe.
--   *Lot size* (float) - Sets a size for each newly opened orders/positions (trading volume). Default 0 for auto calculation based on the available account's margin.
+-   *Lot size* (float) - Sets a size for each newly opened orders/positions (trading volume).
+    Default 0 for auto calculation based on the available account's margin.
 -   *Signal open filter* (int) - Sets a trading open signal for all strategies. When 0, filter is disabled.
 -   *Max margin to risk* (float) - Sets percentage of account's margin to risk. When reached, no new orders are opened.
 -   *Log level* (enum) - Sets verbosity level of printed/logged messages.
