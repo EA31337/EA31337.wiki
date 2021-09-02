@@ -10,11 +10,20 @@ The following common parameters are shared across all versions.
 -   *Strategy on M(X)* (enum) - Activates the selected strategy on the given timeframe.
 -   *Lot size* (float) - Sets a size for each newly opened orders/positions (trading volume).
     Default 0 for auto calculation based on the available account's margin.
--   *Signal open filter* (int) - Sets a trading open signal for all strategies. When 0, filter is disabled.
 -   *Max margin to risk* (float) - Sets percentage of account's margin to risk. When reached, no new orders are opened.
 -   *Log level* (enum) - Sets verbosity level of printed/logged messages.
 -   *Display EA details on chart* - Whether to print EA's messages on the current chart.
 -   *EA's magic number* - Unique number assigned to EA's strategies. Change this when running multiple EAs on the same account.
+
+### Filters (Advanced & Rider)
+
+The following shared parameters are mostly used in *Advanced* and *Rider*.
+
+-   *Signal open filter* (int) - Sets a trading open signal filter for all strategies. When 0, filter is disabled.
+-   *Signal close filter* (int) - Sets a trading close signal filter for all strategies. When 0, filter is disabled.
+-   *Signal time filter* (int) - Sets a market hours trading filter for all strategies. When 0, filter is disabled.
+-   *Signal strategy filter* (int) - Sets a strategy filter for additional signal verification. When 0, filter is disabled.
+-   *Signal tick filter* (int) - Sets a tick filter (which ticks should be processed). When 0, filter is disabled.
 
 ### Tasks (Advanced & Rider)
 
@@ -25,12 +34,6 @@ The following condition-action based tasks parameters are used in *Advanced* and
 
 For example, you can configure a task to close all active orders when account's equity reaches 1%,
 however it's not a good idea when you're running multiple robots on the same account.
-
-### Advanced (Advanced & Rider)
-
-The following shared parameters are used in *Advanced* and *Rider*.
-
--   *Signal close filter* (int) - Sets a trading close signal for all strategies. When 0, filter is disabled.
 
 ### Advanced specific
 
