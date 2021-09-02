@@ -48,4 +48,5 @@ The following parameters are *Advanced* specific.
 
 The following parameters are *Rider* specific.
 
--   *Stop loss* (enum) - Sets trailing stop method to be controlled by the given strategy (on M30) for all timeframes.
+-   *Stop loss strategy* (enum) - Sets trailing stop method to be controlled by the given strategy.
+-   *Stop loss timeframe* (enum) - Sets a timeframe for the selected trailing stop.
