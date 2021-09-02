@@ -16,14 +16,14 @@ The following common parameters are shared across all versions.
 -   *Display EA details on chart* - Whether to print EA's messages on the current chart.
 -   *EA's magic number* - Unique number assigned to EA's strategies. Change this when running multiple EAs on the same account.
 
-### Actions (Advanced & Rider)
+### Tasks (Advanced & Rider)
 
-The following condition-action parameters are used in *Advanced* and *Rider*.
+The following condition-action based tasks parameters are used in *Advanced* and *Rider*.
 
--   *Action's condition* (enum) - Sets a condition to check.
--   *Action's to execute* (enum) - Sets an action to execute when above condition is met.
+-   *X: Task's condition* (enum) - Sets a condition to check.
+-   *X: Task's to execute* (enum) - Sets an action to execute when the above condition is met.
 
-For example, you can configure condition-action parameters to close all active orders when account's equity reaches 1%,
+For example, you can configure a task to close all active orders when account's equity reaches 1%,
 however it's not a good idea when you're running multiple robots on the same account.
 
 ### Advanced (Advanced & Rider)
