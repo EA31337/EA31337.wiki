@@ -22,14 +22,14 @@ The following shared parameters are mostly used in *Advanced* and *Rider*.
 -   *Signal open filter* (int) - Sets a trading open signal filter for all strategies.
 
     - 0 - disabled
-    - 1 - do not open trades on the same candle
+    - 1 - avoid opening multiple trades in the same strategy's candle
     - 2 - open trades only with the main trend
     - 4 - open trades when price is above pivot point of the current strategy's candle
     - 8 - do not open trades when there are opposite active trades (hedging)
     - 16 - open trades only on candle's peak prices
     - 32 - do not open trades when there are better one already opened in the same direction
-    - 64 - do not open trades when equity is lower than 1%
-    - -64 - do not open trades when equity is higher than 1%
+    - 64 - do not open trades when account's equity is lower than 1%
+    - -64 - do not open trades when account's equity is higher than 1%
 
 -   *Signal close filter* (int) - Sets a trading close signal filter for all strategies. When 0, filter is disabled.
 -   *Signal time filter* (int) - Sets a market hours trading filter for all strategies. When 0, filter is disabled.
