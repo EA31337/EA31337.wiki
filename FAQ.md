@@ -23,6 +23,7 @@
 ### Troubleshooting
 
 * [Error: TradeAllowed: Trade is not allowed at the moment, check the settings!](https://github.com/EA31337/EA31337/issues/131)
+* [Error 218: Trading is not allowed for this symbol](https://github.com/EA31337/EA31337/issues/282)
 
 ### Social
 
