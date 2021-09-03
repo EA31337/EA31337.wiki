@@ -30,11 +30,52 @@ The following shared parameters are mostly used in *Advanced* and *Rider*.
     - 32 - do not open trades when there are better one already opened in the same direction
     - 64 - do not open trades when account's equity is lower than 1%
     - -64 - do not open trades when account's equity is higher than 1%
+    - Note: When combining filters by a sum, AND operation applies. Negative values will negate filter.
 
--   *Signal close filter* (int) - Sets a trading close signal filter for all strategies. When 0, filter is disabled.
+-   *Signal close filter* (int) - Sets a trading close signal filter for all strategies.
+
+    - 0 - disabled
+    - 1 - avoid closing multiple trades in the same strategy's candle
+    - 2 - avoid closing trades in the direction with the main trend
+    - 4 - avoid closing trades when price is above pivot point of the current strategy's candle
+    - 8 - close trades only when open price is below or above the previous highs/lows
+    - 16 - close trades only on candle's peak prices
+    - 32 - avoid closing trades when there are better one already opened in the same direction
+    - 64 - avoid closing trades when account's equity is not higher than 1%
+    - -64 - avoid closing trades when account's equity is not lower than 1%
+    - Note: When combining filters by a sum, OR operation applies. Negative values will negate filter.
+
 -   *Signal time filter* (int) - Sets a market hours trading filter for all strategies. When 0, filter is disabled.
--   *Signal strategy filter* (int) - Sets a strategy filter for additional signal verification. When 0, filter is disabled.
+
+    - 0 - disabled
+    - 1 - Chicago's trading hours (14-23 GMT)
+    - 2 - Frankfurt's trading hours (7-16 GMT)
+    - 4 - Hong Kong's trading hours (1-10 GMT)
+    - 8 - London's trading hours (8-17 GMT)
+    - 16 - New York's trading hours (13-22 GMT)
+    - 32 - Sydney's trading hours (22-7 GMT)
+    - 64 - Tokyo's trading hours (0-9 GMT)
+    - 128 - Wellington's trading hours (22-6 GMT)
+    - Note: When combining filters by a sum, OR operation applies. Negative values will negate filter.
+
+-   *Signal strategy filter* (int) - Sets a strategy filter for additional signal verification.
+
+    - 0 - disabled
+    - 1 - on multiple signals per timestamp, only first is processed
+    - 2 - minute-based strategies can only open trades on confirmed signal from any of hour-based strategies
+
 -   *Signal tick filter* (int) - Sets a tick filter (which ticks should be processed). When 0, filter is disabled.
+
+    - 0 - process all ticks
+    - 1 - ticks on every each minute are processed
+    - 2 - low and high ticks of the bar are processed
+    - 4 - peak prices of each minute are processed
+    - 8 - unique ticks are processed (avoid duplicates)
+    - 16 - ticks in the middle of the bar/candle
+    - 32 - bar open price ticks
+    - 64 - every 10th of the bar/candle
+    - 128 - process tick on every 10 second
+    - Note: When combining filters by a sum, OR operation applies for positive values, AND for negative.
 
 Notes:
 
