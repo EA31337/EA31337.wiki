@@ -1,10 +1,21 @@
 The optimization of the EA is a very challenging task. Here are few tips:
 
+### Platform
+
+
+- Recommended platform for optimization tests is MT5 (which is significantly better, quicker, and has better tick processing), not MT4 (older, and no longer supported). Default broker tick data from MT5 is more reliable than MT4 data downloaded from _History center_ (not recommended for tick-based tests).
+- For reliable backtesting/optimization in MT4, see: [[Backtesting in MT4]]. Basically you need to download tick data from broker and convert it to FXT/HST formats.
+- The test results done in MT5 can be different to MT4 due to differences in data and tick processing and its algorithms, differences in indicator implementations, broker data and settings, and many more variables. So if you're optimizing in MT5 to run in MT4, verify your results back in MT4.
+
+### Modelling
+
+- Always compare or confirm the final setup with _Every tick_ modelling (not OHLC/Control points), as the results can be different.
+
 ### Make all trades equal
 
 All trades along the test should be equal as possible, so they're not dependent on the previous success or rely on the current balance, so:
 
-- Set lot size to the minimum (e.g. _0.01_), so they are not automatically increased with the balance.
+- Use fixed lots (e.g. set your lot size to the minimum like _0.01_), so the results are not influenced by auto increase.
 - Use *Close time* to close trades after certain amount of time or number of candles, so you can find signals which are more reliable (not based on luck).
 
     If the trades are open for too long (Lite/Advanced), the conditions used to open the trade are no longer relevant (based on technical indicator data), so they cannot be trusted anymore (support, resistance and pivot points are different each day). Otherwise, you're relying your trading based on luck (not technicals) which won't repeat in the future.
