@@ -1,7 +1,8 @@
-The optimization of the EA is a very challenging task. Here are few tips:
+The optimization of the EA can be a very challenging task. Find below some optimization tips.
+
+## General
 
 ### Platform
-
 
 - Recommended platform for optimization tests is MT5 (which is significantly better, quicker, and has better tick processing), not MT4 (older, and no longer supported). Default broker tick data from MT5 is more reliable than MT4 data downloaded from _History center_ (not recommended for tick-based tests).
 - For reliable backtesting/optimization in MT4, see: [[Backtesting in MT4]]. Basically you need to download tick data from broker and convert it to FXT/HST formats.
@@ -33,3 +34,11 @@ All trades along the test should be equal as possible, so they're not dependent 
 
 - When you've less than 1 trade per day on average (especially on minute-based signals), that's a bad sign. Either your market data that you're using to test is not reliable, or you've enabled too many filters. In this case results can be not reliable.
 - When your optimization tests are too slow, try to split into smaller parts. For quicker runs, try to use _1 minute OHLC_/_Control points_ modelling (not recommended) to have some rough idea which param values are better, but the results could not be reliable.
+
+## Optimizing EA31337
+
+Read more at:
+
+- [How to pick & prioritize optimization parameters since we can't simply do all of them at once][GH-285].
+
+[GH-285]: https://github.com/EA31337/EA31337/issues/285
