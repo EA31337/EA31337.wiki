@@ -90,8 +90,7 @@ The following condition-action based tasks parameters are used in *Advanced* and
 -   *X: Task's condition* (enum) - Sets a condition to check.
 -   *X: Task's to execute* (enum) - Sets an action to execute when the above condition is met.
 
-For example, you can configure a task to close all active orders when account's equity reaches 1%,
-however it's not a good idea when you're running multiple robots on the same account.
+For example, you can configure a task to close all active trades when EA's equity reaches certain %.
 
 ### Advanced specific
 
