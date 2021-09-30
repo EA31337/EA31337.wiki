@@ -19,6 +19,7 @@
 
 * [How trade conditions work (e.g. Trade_WPR)?](https://github.com/EA31337/EA31337/issues/116)
 * [How lot size is calculated?](https://github.com/EA31337/EA31337/issues/50)
+* [Adding a strategy](https://github.com/EA31337/EA31337/discussions/305)
 
 ### Troubleshooting
 
