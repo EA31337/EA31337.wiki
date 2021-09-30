@@ -29,6 +29,6 @@
 
 * [Do you have a Telegram group or any other social platform?](https://github.com/EA31337/EA31337/issues/134)
 
-### Other
+### Read more
 
-* [and more](https://github.com/EA31337/EA31337/issues?q=is%3Aissue+label%3Aquestion+label%3AFAQ).
+* [and more questions at _Discussions_](https://github.com/EA31337/EA31337/discussions/categories/q-a).
