@@ -7,13 +7,13 @@ The EA provides the following basic input parameters.
 
 The following common parameters are shared across all versions.
 
--   *Strategy on M(X)* (enum) - Activates the selected strategy on the given timeframe.
+-   *Strategy on M(X)* (enum) - Activates the selected strategy on the given M(X) timeframe.
 -   *Lot size* (float) - Sets a size for each newly opened orders/positions (trading volume).
     Default 0 for auto calculation based on the available account's margin.
--   *Max margin to risk* (float) - Sets percentage of account's margin to risk. When reached, no new orders are opened.
--   *Log level* (enum) - Sets verbosity level of printed/logged messages.
--   *Display EA details on chart* - Whether to print EA's messages on the current chart.
+-   *Max margin to risk* (float) - Sets percentage of account's margin to risk. When reached based on equity, no new orders are opened.
 -   *EA's magic number* - Unique number assigned to EA's strategies. Change this when running multiple EAs on the same account.
+-   *Display EA details on chart* - Whether to print EA's messages on the current chart.
+-   *Log level* (enum) - Sets verbosity level of printed/logged messages.
 
 ### Filters (Advanced & Rider)
 
@@ -92,11 +92,14 @@ The following condition-action based tasks parameters are used in *Advanced* and
 
 For example, you can configure a task to close all active trades when EA's equity reaches certain %.
 
+Note: At this moment, filters takes precedence. That means if you set the task to close the orders at certain condition, but current filters won't allow it, the orders won't be closed.
+
 ### Advanced specific
 
 The following parameters are *Advanced* specific.
 
 -   *EA's Stops on M(X)* (enum) - Overrides trailing stop method to be controlled by the given strategy for the given timeframe.
+    Default: (None) - which means to not override the stops and use the current strategy stops.
 -   *Close loss* (float) - Sets a maximum fixed closing loss (in pips) for all open orders
     (not related to stop-loss dynamic values).
 -   *Close profit* (float) - Sets a maximum fixed closing profit (in pips) for all open orders
