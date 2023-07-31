@@ -64,6 +64,8 @@ The following shared parameters are mostly used in *Advanced* and *Rider*.
     - 1 - on multiple signals per timestamp, only first is processed
     - 2 - minute-based strategies can only open trades on confirmed signal from any of hour-based strategies
 
+Note: Available in v2.013 and v2.005.
+
 -   *Signal tick filter* (int) - Sets a tick filter (which ticks should be processed). When 0, filter is disabled.
 
     - 0 - process all ticks
@@ -82,6 +84,30 @@ Notes:
 - To combine filters, set the sum (e.g. 3 will apply 1 and 2 at once). 
 - Signal filters applies to each strategy separately.
 - To negate open and close filters, set the negative number instead.
+
+-   *S-Filter* - *Strategy filter* (int) - Sets a strategy filter (which strategies should be activated).
+
+    - 0 - Disables all strategies.
+    - 1 - Enables only strategy on M1.
+    - 2 - Enables only strategy on M5.
+    - 4 - Enables only strategy on M15.
+    - 8 - Enables only strategy on M30.
+    - 16 - Enables only strategy on H1.
+    - 32 - Enables only strategy on H2.
+    - 64 - Enables only strategy on H3.
+    - 128 - Enables only strategy on H4.
+    - 256 - Enables only strategy on H6.
+    - 512 - Enables only strategy on H8.
+    - 1024 - Enables only strategy on H12.
+    - 2047 - Enables all above strategies.
+
+Notes:
+
+- To combine strategies, set the sum (e.g. 3 will apply 1st and 2nd strategy at once).
+- When 2047 is set, it means all, because it's a sum of all of the above.
+- This filter is useful for optimization test to find the best configuration of strategies and identify which ones are the weakest.
+- Hint: Do not forget to reset it back to 2047 when you finish optimization to avoid confusion which one are disabled and which are not.
+- Hint: To find the best enabled M-based strategies, optimize between 2032 and 2047.
 
 ### Tasks (Advanced & Rider)
 
