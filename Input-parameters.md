@@ -30,7 +30,12 @@ The following shared parameters are mostly used in *Advanced* and *Rider*.
     - 32 - do not open trades when there are better one already opened in the same direction
     - 64 - do not open trades when account's equity is lower than 1%
     - -64 - do not open trades when account's equity is higher than 1%
-    - Note: When combining filters by a sum, AND operation applies. Negative values will negate filter.
+
+    Notes:
+    - To combine filters, set the sum.
+    - When combining filters by a sum, OR operation applies.
+    - Negative values will negate filter.
+
 
 -   *Signal close filter* (int) - Sets a trading close signal filter for all strategies.
 
@@ -43,7 +48,11 @@ The following shared parameters are mostly used in *Advanced* and *Rider*.
     - 32 - avoid closing trades when there are better one already opened in the same direction
     - 64 - avoid closing trades when account's equity is not higher than 1%
     - -64 - avoid closing trades when account's equity is not lower than 1%
-    - Note: When combining filters by a sum, OR operation applies. Negative values will negate filter.
+
+    Notes:
+    - To combine filters, set the sum.
+    - When combining filters by a sum, OR operation applies.
+    - Negative values will negate filter.
 
 -   *Signal time filter* (int) - Sets a market hours trading filter for all strategies. When 0, filter is disabled.
 
@@ -56,7 +65,11 @@ The following shared parameters are mostly used in *Advanced* and *Rider*.
     - 32 - Sydney's trading hours (22-7 GMT)
     - 64 - Tokyo's trading hours (0-9 GMT)
     - 128 - Wellington's trading hours (22-6 GMT)
-    - Note: When combining filters by a sum, OR operation applies. Negative values will negate filter.
+
+    Notes:
+    - To combine filters, set the sum (e.g. 24 value will apply London and New York hours at the same time).
+    - When combining filters by a sum, by default OR operation applies.
+    - Negative values will negate filter. E.g. -8 won't trade on London's market hours.
 
 -   *Signal strategy filter* (int) - Sets a strategy filter for additional signal verification.
 
@@ -64,7 +77,10 @@ The following shared parameters are mostly used in *Advanced* and *Rider*.
     - 1 - on multiple signals per timestamp, only first is processed
     - 2 - minute-based strategies can only open trades on confirmed signal from any of hour-based strategies
 
-Note: Available in v2.013 and v2.005.
+    Notes:
+
+    - To combine filters, set the sum (e.g. 3 will apply 1st and 2nd filter at once).
+    - Available only in v2.013 and v2.005.
 
 -   *Signal tick filter* (int) - Sets a tick filter (which ticks should be processed). When 0, filter is disabled.
 
@@ -79,11 +95,10 @@ Note: Available in v2.013 and v2.005.
     - 128 - process tick on every 10 second
     - Note: When combining filters by a sum, OR operation applies for positive values, AND for negative.
 
-Notes:
+    Notes:
 
-- To combine filters, set the sum (e.g. 3 will apply 1 and 2 at once). 
-- Signal filters applies to each strategy separately.
-- To negate open and close filters, set the negative number instead.
+    - To combine filters, set the sum (e.g. 3 will apply 1 and 2 at once).
+    - Positive values combines tick filters using AND operator, negative values with OR operator. So with AND operator, some combinations are exclusive, therefore not producing any trades.
 
 -   *S-Filter* - *Strategy filter* (int) - Sets a strategy filter (which strategies should be activated).
 
@@ -101,13 +116,13 @@ Notes:
     - 1024 - Enables only strategy on H12.
     - 2047 - Enables all above strategies.
 
-Notes:
+    Notes:
 
-- To combine strategies, set the sum (e.g. 3 will apply 1st and 2nd strategy at once).
-- When 2047 is set, it means all, because it's a sum of all of the above.
-- This filter is useful for optimization test to find the best configuration of strategies and identify which ones are the weakest.
-- Hint: Do not forget to reset it back to 2047 when you finish optimization to avoid confusion which one are disabled and which are not.
-- Hint: To find the best enabled M-based strategies, optimize between 2032 and 2047.
+    - To combine strategies, set the sum (e.g. 3 will apply 1st and 2nd strategy at once).
+    - When 2047 is set, it means all, because it's a sum of all of the above.
+    - This filter is useful for optimization test to find the best configuration of strategies and identify which ones are the weakest.
+    - Hint: Do not forget to reset it back to 2047 when you finish optimization to avoid confusion which one are disabled and which are not.
+    - Hint: To find the best enabled M-based strategies, optimize between 2032 and 2047.
 
 ### Tasks (Advanced & Rider)
 
