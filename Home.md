@@ -10,6 +10,7 @@ Welcome to the EA31337 wiki pages!
 
 ### Backtesting
 
+- [[Backtesting using Colab]]
 - [[Backtesting using Docker]]
 - [[Backtesting in MT4]]
 
