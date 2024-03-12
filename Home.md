@@ -8,6 +8,10 @@ Welcome to the EA31337 wiki pages!
 - [[Input parameters]]
 - [[FAQ: Frequently Asked Questions|FAQ]]
 
+### Settings/Inputs
+
+- [[Trade Close Conditions inputs]]
+
 ### Backtesting
 
 - [[Backtesting using Colab]]
