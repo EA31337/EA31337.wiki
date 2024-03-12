@@ -1,3 +1,7 @@
+
+![image](https://github.com/EA31337/EA31337/assets/15697629/9967135a-6ed8-4efc-9698-9ce5bad1e368)
+
+
 There are a few ways how trades can be closed automatically.
 
 * Close loss/profit input parameters (when set to non-zero value). These values works in stealth mode, checked periodically, so not visible on SL/TP). Set it to zero to disable.
