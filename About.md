@@ -36,3 +36,7 @@ It is an ongoing open-source project that invites contributions
 and enhancements from both coders and traders.
 This collaborative approach ensures continuous improvement
 and innovation in trading strategies.
+
+----
+
+Read next: [[Features]]
