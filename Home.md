@@ -2,7 +2,7 @@ Welcome to the EA31337 wiki pages!
 
 ### Basics
 
-- [[Intro]]
+- [[About]]
 - [[Before you start]]
 - [[Installation]]
 - [[Input parameters]]
