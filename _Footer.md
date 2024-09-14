@@ -1,3 +1,7 @@
+[[Home]] | [[About]] | [[Features]] | [[Installation]] | [[Input parameters]] | [[Compilation]] | [[FAQ]]
+
+<!-- Banners -->
+
 [![Release][github-release-image]][github-release-link]
 [![Discuss][gh-discuss-badge]][gh-discuss-link]
 [![Channel][tg-channel-image]][tg-channel-link]
