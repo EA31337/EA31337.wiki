@@ -1,6 +1,6 @@
 Welcome to the EA31337 wiki pages!
 
-### Basics
+### General
 
 - [[About]]
 - [[Features]]
