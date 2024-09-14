@@ -2,7 +2,7 @@ Please read these recommended guidelines:
 
 - Always be cautious, Forex is the largest and most liquid market in the world.
 - Invest time in understanding functionality before use.
-  [Test thoroughly](#testing).
+  [[Test thoroughly|Home#testing]].
 - Demo trade any new configuration for weeks before going live.
 - Don't rush, that's the quickest way to failure.
 - Rigorously backtest parameter changes prior to committing capital.
