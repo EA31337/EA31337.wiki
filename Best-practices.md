@@ -18,3 +18,7 @@ Please read these recommended guidelines:
 - While running on live, keep monitoring your account (e.g. for any
   warnings/errors in the logs).
 - Stay patient for opportunities matching strategy conditions.
+
+----
+
+Read next: [[Important notes]]
