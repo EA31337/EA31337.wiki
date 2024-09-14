@@ -3,6 +3,7 @@ Please trade responsively and follow the following safety hints to avoid any sur
 ### Basics
 
 - Do not expect the EA (Expert Advisor) to solve your financial problems, it won't. It is not the holy grail.
+- Do not invest money you cannot afford to lose.
 - Take some time to get familiar with this trading robot (EA) and its settings as **it is not Turn-on-and-forget robot**. Otherwise, it is like owning a Porsche, despite of high expectations of such high-end car, you can easily end up in disaster if you don't know how to drive with it. All you need to do is to learn more about EA, market, platform and broker that you're using.
 
 ### Risk
