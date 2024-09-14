@@ -1,4 +1,4 @@
-## Disclaimer and Risk Warnings
+## Risk Warnings
 
 **Do not invest money you cannot afford to lose**.
 
@@ -7,6 +7,8 @@ level of risk so you should only speculate with money you can afford to lose.
 You can lose more than your initial deposit and stake.  Please ensure your
 chosen method matches your investment objectives, familiarize yourself with the
 risks involved and if necessary seek independent advice.
+
+## NFA and CTFC Disclaimers
 
 NFA and CTFC Required Disclaimers: Trading in the Foreign Exchange market as
 well as in Futures Market and Options or in the Stock Market is a challenging
