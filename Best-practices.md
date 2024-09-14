@@ -9,6 +9,7 @@ Recommendations when dealing with Forex brokers:
 - Test withdrawal procedure with your broker as soon as you can to avoid surprises. Even for small amounts.
 - Use a broker permitting micro lots and hedged positions.
 - Use only established and well-known brokers.
+- Use regulated brokers only (e.g. FCA-regulated or similar, depending on your country).
 
 ## General recommendations
 
