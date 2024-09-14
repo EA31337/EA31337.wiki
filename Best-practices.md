@@ -2,6 +2,7 @@
 
 Recommendations when dealing with Forex brokers:
 
+- Check reviews about your broker at Trustpilot or FPA (Forex Peace Army).
 - Choose a broker with steady, low spreads and no trade interventions.
 - Do not invest 100% of your funds, start small. Once you're happy, add more.
 - Do not share your broker's account credentials with anyone. Keep it safe.
@@ -10,6 +11,7 @@ Recommendations when dealing with Forex brokers:
 - Use a broker permitting micro lots and hedged positions.
 - Use only established and well-known brokers.
 - Use regulated brokers only (e.g. FCA-regulated or similar, depending on your country).
+- Watch out for scam brokers.
 
 ## General recommendations
 
