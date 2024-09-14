@@ -24,12 +24,14 @@
 - **Demo Testing**: Run new configurations in demo accounts for weeks before live trading.
 - **Education**: Invest time in learning EA functionalities before use.
 - **EA Conflicts**: Avoid running multiple EAs on the same account to prevent interference.
+- **Log Analysis**: Regularly check the logs for any errors or warnings. This can help in troubleshooting or preempting issues before they affect trading.
 - **Monitoring**: Keep an eye on accounts with high spreads (>2 pips) or volatility. In addition, slow networks or short disruptions may significantly impact the performance.
 - **Operational Continuity**: Run EAs on a VPS for uninterrupted 24/7 operation, not on personal devices that require shutdowns.
 - **Optimization**: By default EA31337 is optimized for EURUSD; other pairs or different parameters require separate optimization.
 - **Performance Review**: If an EA underperforms for weeks, reassess settings and re-optimize.
 - **Position Sizing**: Use default EA's auto-position sizing to allow organic growth with your account.
 - **Parameter Changes**: Avoid changing EA settings without thorough backtesting.
+- **Regular Updates**: Keep your EAs updated. Developers often release updates to improve performance or fix bugs.
 - **Risk Management**: Resist increasing lot sizes or risk parameters during winning streaks.
 
 ## Market recommendations
@@ -48,10 +50,13 @@
 
 - **Auto-Start**: Configure your platform and EA to start automatically post-reboot.
 - **Connectivity**: Ensure your VPS has a stable, low-latency connection to your broker's server.
-- **Location**: Test different VPS locations and choose the one with the lowest latency to your broker (check for ping responses).
+- **Location**: Test different VPS locations and choose a server location that's closest to your broker's server to reduce latency (check for ping responses).
 - **Quality**: Select a VPS provider known for reliability and speed.
+- **Real-time Monitoring**: Use tools or scripts that can alert you via email or push notifications if an EA stops working.
 - **Regular Checks**: Regularly verify that your VPS, platform, and EA are functioning correctly.
+- **Resource Management**: Ensure your system has enough RAM and CPU power. Especially if running multiple EA instances or on multiple charts, which can be resource-intensive.
 - **System Settings**: Disable automatic OS reboots that could interrupt trading.
+- **System Updates**: Ensure your operating system and all related software are up-to-date to protect against vulnerabilities.
 
 ----
 
