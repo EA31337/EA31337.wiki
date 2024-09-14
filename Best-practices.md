@@ -3,6 +3,7 @@ Please read these recommended guidelines:
 - Invest time in understanding functionality before use.
   [Test thoroughly](#testing).
 - Demo trade any new configuration for weeks before going live.
+- Don't rush, that's the quickest way to failure.
 - Rigorously backtest parameter changes prior to committing capital.
 - Choose a broker with steady, low spreads and no trade interventions.
 - Start small to evaluate performance holistically, then size wisely.
