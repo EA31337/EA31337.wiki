@@ -2,7 +2,7 @@ Please trade responsively and follow the following safety hints to avoid any sur
 
 ### Basics
 
-- Do not expect the EA (Expert Advisor) to solve your financial problems, it won't. It is not the holy grail, trading always involves risk.
+- **Do not expect this or any EA to solve your financial problems, it won't.** No system, including this EA, is the "holy grail" of trading; it's a tool that requires understanding, strategy, and risk management to potentially yield success. Remember, Forex is the world's largest financial market, where you're up against the largest banks and seasoned professionals.
 - **Do not invest money you cannot afford to lose.**
 - **Familiarize yourself with the EA** and its settings. This isn't a 'set and forget' tool. Understanding how to operate it is crucial, akin to learning how to drive a high-performance car.
 
