@@ -5,7 +5,7 @@ Welcome to the EA31337 wiki pages!
 - [[About]]
 - [[Features]]
 - [[Best practices]]
-- [[Important notes]]
+- [[IMPORTANT NOTES]]
 - [[Installation]]
 - [[Input parameters]]
 - [[FAQ: Frequently Asked Questions|FAQ]]
