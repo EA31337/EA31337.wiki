@@ -34,7 +34,9 @@ Please read these general recommended guidelines:
 - Beware spreads widening and high volatility during Forex news events.
 - Stick to major and liquid symbols (e.g. EURUSD, EURGBP).
 
-## VPS recommendations
+## VPS
+
+Best practises when running EA on VPS (Virtual Private Server):
 
 - Ensure a stable, high-quality internet connection with low latency to your broker's servers.
 - Test different locations to see which one can produce lowest ping response.
