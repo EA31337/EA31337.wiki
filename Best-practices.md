@@ -37,6 +37,7 @@ Please read the following general recommendations related to running EA (Expert 
   You need to run it on a VPS (Virtual Private Server) for reliable 24/7 operation.
 - Invest time in understanding functionality before use.
   [[Test thoroughly|Home#testing]].
+- It is not recommended to run different EAs on the same account. It can cause conflicts and problems.
 - Rigorously backtest parameter changes prior to committing capital.
 - Start small to evaluate performance holistically, then size wisely.
 - When EA is losing constantly for weeks, check the settings. Consider running backtest and optimization against your broker's data.
