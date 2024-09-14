@@ -1,5 +1,7 @@
 ## Disclaimer and Risk Warnings
 
+**Do not invest money you cannot afford to lose**.
+
 Trading any financial market involves risk.  All forms of trading carry a high
 level of risk so you should only speculate with money you can afford to lose.
 You can lose more than your initial deposit and stake.  Please ensure your
@@ -14,7 +16,7 @@ before deciding to participate in Foreign Exchange (FX) trading or in Trading
 Futures, Options or stocks, you should carefully consider your investment
 objectives, level of experience and risk appetite.
 
-**Do not invest money you cannot afford to lose**.
+## CFTC Rule
 
 CFTC RULE 4.41 - HYPOTHETICAL OR SIMULATED PERFORMANCE RESULTS HAVE
 CERTAIN LIMITATIONS.  UNLIKE AN ACTUAL PERFORMANCE RECORD,
