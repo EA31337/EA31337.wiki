@@ -1,4 +1,4 @@
-[[Home]] | [[About]] | [[Features]] | [[Installation]] | [[Input parameters]] | [[Compilation]] | [[FAQ]]
+[[Home]] | [[About]] | [[Features]] | [[Best practices]] | [[IMPORTANT NOTES]] || [[Installation]] | [[Input parameters]] | [[Compilation]] | [[FAQ]]
 
 <!-- Banners -->
 
