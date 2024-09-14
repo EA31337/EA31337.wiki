@@ -28,6 +28,7 @@ Please read the following general recommendations related to running EA (Expert 
 
 - Allow auto-position sizing to organically increase with account growth.
 - Backtest EA using your broker's market data with variable spread.
+- By default, EA is optimized to run on EURUSD symbol pair. Do not run on other pairs without optimization.
 - Closely monitor account with spreads above 2 pip spreads or high volatility.
   Slow network or short disruptions may significantly impact the performance.
 - Demo trade any new configuration for weeks before going live.
@@ -38,6 +39,7 @@ Please read the following general recommendations related to running EA (Expert 
 - Invest time in understanding functionality before use.
   [[Test thoroughly|Home#testing]].
 - It is not recommended to run different EAs on the same account. It can cause conflicts and problems.
+- It is not recommended to run EA with the default parameters on symbol pairs with spread above 2 pips. You need to run optimization first.
 - Rigorously backtest parameter changes prior to committing capital.
 - Start small to evaluate performance holistically, then size wisely.
 - When EA is losing constantly for weeks, check the settings. Consider running backtest and optimization against your broker's data.
