@@ -16,6 +16,7 @@ Please read these general recommended guidelines:
 ## EA recommendations
 
 - Allow auto-position sizing to organically increase with account growth.
+- Backtest EA using your broker's market data with variable spread.
 - Closely monitor account with spreads above 2 pip spreads or high volatility.
   Slow network or short disruptions may significantly impact the performance.
 - Demo trade any new configuration for weeks before going live.
@@ -34,12 +35,23 @@ Please read these general recommended guidelines:
 - Beware spreads widening and high volatility during Forex news events.
 - Stick to major and liquid symbols (e.g. EURUSD, EURGBP).
 
+## Platform recommendations
+
+- Do not switch between timeframes too often, it reloads EA each time for no reason (it's by platform design).
+- Use MetaTrader 5 when possible over MetaTrader 4, it is more reliable.
+
 ## VPS
 
 Best practises when running EA on VPS (Virtual Private Server):
 
+- Choose hosting provider with reliable and fast VPSes.
+- Disable automatic reboots of your operating system.
 - Ensure a stable, high-quality internet connection with low latency to your broker's servers.
+- Ensure platform and EA will start automatically when your system reboots.
+- Periodically check your VPS whether platform and EA is still running as expected.
+- You can also use dedicated server instead of VPS as well.
 - Test different locations to see which one can produce lowest ping response.
+- When using small instances on cloud providers, ensure they're fast enough.
 
 ----
 
