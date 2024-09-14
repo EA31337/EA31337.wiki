@@ -9,6 +9,10 @@ Please trade responsively and follow the following safety hints to avoid any sur
 - Never increase any lots or risk criteria if your trading is going well as EA will do that gradually as your balance increases.
 - Always backtest the current settings for few weeks or so before using them in real trading.
 
+### Manual trading
+
+- If you're not experienced trader or you can't manage stress, simply don't trade on your own.
+
 ### Backtesting & optimization
 
 - **The backtest results can't predict the future prices**, these are just for the reference. It demonstrates how EA manages the risk and adjust to different market conditions in general.
