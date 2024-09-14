@@ -26,3 +26,7 @@ indicative of future performance.
 Use of EA31337 trading robot serves as your acknowledgement and representation
 that you have read and understand these TERMS OF USE and that you agree to be
 bound by such Terms of Use ("License Agreement").
+
+----
+
+Read next: [[Disclaimers]]
