@@ -2,6 +2,7 @@
 
 - Choose a broker with steady, low spreads and no trade interventions.
 - Do not invest 100% of your funds, start small. Once you're happy, add more.
+- Do not share your broker's account credentials with anyone. Keep it safe.
 - Ideally use broker with support for MetaTrader 5 over 4.
 - Test withdrawal procedure with your broker as soon as you can to avoid surprises. Even for small amounts.
 - Use a broker permitting micro lots and hedged positions.
