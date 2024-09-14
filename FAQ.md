@@ -2,7 +2,7 @@
 
 ### Usage
 
-* [What is the difference between Advanced and Rider?](https://github.com/orgs/EA31337/discussions/418)
+* [What is the difference between different versions (e.g. Advanced and Rider)?](https://github.com/orgs/EA31337/discussions/418)
 
 ### Backtesting
 
