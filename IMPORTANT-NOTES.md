@@ -46,4 +46,4 @@ Please trade responsively and follow the following safety hints to avoid any sur
 
 ----
 
-Read next: [[Disclaimers]]
+Read next: [[Legal]]
