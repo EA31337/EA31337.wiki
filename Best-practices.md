@@ -1,6 +1,7 @@
 ## Broker recommendations
 
 - Choose a broker with steady, low spreads and no trade interventions.
+- Ideally use broker with support for MetaTrader 5 over 4.
 - Use a broker permitting micro lots and hedged positions.
 - Use only established and well-known brokers.
 
@@ -15,11 +16,14 @@ Please read these general recommended guidelines:
 
 ## EA recommendations
 
+Please read the following general recommendations related to running EA (Expert Advisor):
+
 - Allow auto-position sizing to organically increase with account growth.
 - Backtest EA using your broker's market data with variable spread.
 - Closely monitor account with spreads above 2 pip spreads or high volatility.
   Slow network or short disruptions may significantly impact the performance.
 - Demo trade any new configuration for weeks before going live.
+- Do not change random parameters or strategies without backtesting EA again.
 - Do not increase any lot size or risk criteria if your tradings are going well.
 - Invest time in understanding functionality before use.
   [[Test thoroughly|Home#testing]].
@@ -38,7 +42,7 @@ Please read these general recommended guidelines:
 ## Platform recommendations
 
 - Do not switch between timeframes too often, it reloads EA each time for no reason (it's by platform design).
-- Use MetaTrader 5 when possible over MetaTrader 4, it is more reliable.
+- Use MetaTrader 5 when possible over MetaTrader 4, it is more reliable. Especially for backtest and optimization.
 
 ## VPS
 
