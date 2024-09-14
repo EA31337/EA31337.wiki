@@ -39,6 +39,7 @@ Please read the following general recommendations related to running EA (Expert 
   [[Test thoroughly|Home#testing]].
 - Rigorously backtest parameter changes prior to committing capital.
 - Start small to evaluate performance holistically, then size wisely.
+- When EA is losing constantly for weeks, check the settings. Consider running backtest and optimization against your broker's data.
 - While running on live, keep monitoring your account (e.g. for any
   warnings/errors in the logs) if everything works as expected.
 
