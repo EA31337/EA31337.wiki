@@ -1,74 +1,57 @@
 ## Broker recommendations
 
-Recommendations when dealing with Forex brokers:
-
-- Check reviews about your broker at Trustpilot or FPA (Forex Peace Army).
-- Choose a broker with steady, low spreads and no trade interventions.
-- Do not invest 100% of your funds, start small. Once you're happy, add more.
-- Do not share your broker's account credentials with anyone. Keep it safe.
-- Ideally use broker with support for MetaTrader 5 over 4 for more reliability.
-- Test withdrawal procedure with your broker as soon as you can to avoid surprises. Even for small amounts.
-- Use a broker permitting micro lots and hedged positions.
-- Use only established and well-known brokers.
-- Use regulated brokers only (e.g. FCA-regulated or similar, depending on your country).
-- Watch out for scam brokers.
+- **Invest Wisely**: Start with smaller investments; scale up only when satisfied with performance.
+- **Platform Preference**: Prefer brokers supporting MetaTrader 5 for its enhanced reliability over MetaTrader 4.
+- **Research**: Check broker reviews on platforms like Trustpilot or Forex Peace Army (FPA) before investing.
+- **Select**: Opt for brokers with consistently low spreads and no manipulative trade interventions.
+- **Security**: Never share your account credentials. Keep them secure.
+- **Test Withdrawals**: Early on, test the withdrawal process to ensure it's smooth, even with small amounts.
+- **Trading Options**: Use brokers that allow micro lots and hedging.
+- **Reputation**: Stick to well-established and reputable brokers.
+- **Regulation**: Only use brokers regulated by recognized authorities like the FCA or equivalent.
+- **Scam Awareness**: Be vigilant about potential scam brokers.
 
 ## General recommendations
 
-Please read these general recommended guidelines:
-
-- Always be cautious, Forex is the largest and most liquid market in the world. It's the quickest way to lose your money.
-- Don't rush, that's the quickest way to failure.
-- Manage your expectations by setting realistic goals.
-- Stay patient for opportunities matching strategy conditions.
+- **Caution**: Remember, Forex trading can lead to rapid losses due to its high liquidity and volatility.
+- **Patience**: Avoid rushing into trades; patience often leads to better outcomes.
+- **Realistic Goals**: Set achievable trading goals to manage expectations.
+- **Opportunity**: Wait for clear opportunities that match your trading strategy.
 
 ## EA recommendations
 
-Please read the following general recommendations related to running EA (Expert Advisor):
-
-- Allow auto-position sizing to organically increase with account growth.
-- Backtest EA using your broker's market data with variable spread.
-- By default, EA is optimized to run on EURUSD symbol pair. Do not run on other pairs without optimization.
-- Closely monitor account with spreads above 2 pip spreads or high volatility.
-  Slow network or short disruptions may significantly impact the performance.
-- Demo trade any new configuration for weeks before going live.
-- Do not change random parameters or strategies without backtesting EA again.
-- Do not increase any lot size or risk criteria if your tradings are going well.
-- Do not run EA on laptop or PC which you need to shutdown every night.
-  You need to run it on a VPS (Virtual Private Server) for reliable 24/7 operation.
-- Invest time in understanding functionality before use.
-  [[Test thoroughly|Home#testing]].
-- It is not recommended to run different EAs on the same account. It can cause conflicts and problems.
-- It is not recommended to run EA with the default parameters on symbol pairs with spread above 2 pips. You need to run optimization first.
-- Rigorously backtest parameter changes prior to committing capital.
-- Start small to evaluate performance holistically, then size wisely.
-- When EA is losing constantly for weeks, check the settings. Consider running backtest and optimization against your broker's data.
-- While running on live, keep monitoring your account (e.g. for any
-  warnings/errors in the logs) if everything works as expected.
+- **Backtesting**: Rigorously backtest parameter changes prior to committing capital. Always backtest with your broker's data using variable spreads.
+- **Demo Testing**: Run new configurations in demo accounts for weeks before live trading.
+- **Education**: Invest time in learning EA functionalities before use.
+- **EA Conflicts**: Avoid running multiple EAs on the same account to prevent interference.
+- **Monitoring**: Keep an eye on accounts with high spreads (>2 pips) or volatility. In addition, slow networks or short disruptions may significantly impact the performance.
+- **Operational Continuity**: Run EAs on a VPS for uninterrupted 24/7 operation, not on personal devices that require shutdowns.
+- **Optimization**: By default EA31337 is optimized for EURUSD; other pairs or different parameters require separate optimization.
+- **Performance Review**: If an EA underperforms for weeks, reassess settings and re-optimize.
+- **Position Sizing**: Use default EA's auto-position sizing to allow organic growth with your account.
+- **Parameter Changes**: Avoid changing EA settings without thorough backtesting.
+- **Risk Management**: Resist increasing lot sizes or risk parameters during winning streaks.
 
 ## Market recommendations
 
-- Avoid trading during major news event.
-- Beware spreads widening and high volatility during Forex news events.
-- Stick to major and liquid symbols (e.g. EURUSD, EURGBP).
+- **Currency Pairs**: Focus on major, liquid pairs like EURUSD or EURGBP.
+- **News Events**: Refrain from trading during major economic announcements.
+- **Spreads**: It is not recommended to run EA with the default parameters on symbol pairs with spread above 2 pips. You need to optimize it first.
+- **Volatility**: Be cautious of spread widening and increased volatility during news events.
 
 ## Platform recommendations
 
-- Do not switch between timeframes too often, it reloads EA each time for no reason (it's by platform design).
-- Use MetaTrader 5 when possible over MetaTrader 4, it is more reliable. Especially for backtest and optimization.
+- **Platform Choice**: Prefer MetaTrader 5 for its improved backtesting and optimization capabilities.
+- **Timeframe**: You can use any timeframe, however minimize switching between timeframes on MT4/5 to prevent unnecessary EA reloads.
 
 ## VPS
 
-Best practises when running EA on VPS (Virtual Private Server):
-
-- Choose hosting provider with reliable and fast VPSes.
-- Disable automatic reboots of your operating system.
-- Ensure a stable, high-quality internet connection with low latency to your broker's servers.
-- Ensure platform and EA will start automatically when your system reboots.
-- Periodically check your VPS whether platform and EA is still running as expected.
-- You can also use dedicated server instead of VPS as well.
-- Test different locations to see which one can produce lowest ping response.
-- When using small instances on cloud providers, ensure they're fast enough.
+- **Auto-Start**: Configure your platform and EA to start automatically post-reboot.
+- **Connectivity**: Ensure your VPS has a stable, low-latency connection to your broker's server.
+- **Location**: Test different VPS locations and choose the one with the lowest latency to your broker (check for ping responses).
+- **Quality**: Select a VPS provider known for reliability and speed.
+- **Regular Checks**: Regularly verify that your VPS, platform, and EA are functioning correctly.
+- **System Settings**: Disable automatic OS reboots that could interrupt trading.
 
 ----
 
