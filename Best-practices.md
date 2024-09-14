@@ -21,4 +21,4 @@ Please read these recommended guidelines:
 
 ----
 
-Read next: [[Important notes]]
+Read next: [[IMPORTANT NOTES]]
