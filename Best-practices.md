@@ -1,5 +1,6 @@
 ## Broker recommendations
 
+- **Always opt for reputable and regulated brokers.** Ensure your broker is regulated by recognized financial authorities such as the FCA (Financial Conduct Authority) in the UK, CFTC and NFA in the U.S., or similar reputable bodies in other jurisdictions. Regulation helps ensure that brokers maintain fair practices, transparency, and security for your investments. Using unregulated or poorly regulated brokers can expose you to unnecessary risks, including fraud and mismanagement of funds.
 - **Invest Wisely**: Start with smaller investments; scale up only when satisfied with performance.
 - **Platform Preference**: Prefer brokers supporting MetaTrader 5 for its enhanced reliability over MetaTrader 4.
 - **Research**: Check broker reviews on platforms like Trustpilot or Forex Peace Army (FPA) before investing.
