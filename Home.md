@@ -10,23 +10,25 @@ Welcome to the EA31337 wiki pages!
 ### Setup
 
 - [[Installation]]
+
+### Configuration
+
 - [[Input parameters]]
-
-### Settings/Inputs
-
 - [[Trade Close Conditions inputs]]
 
-### Backtesting
+### Testing
+
+#### Backtesting
 
 - [[Backtesting using Colab]]
 - [[Backtesting using Docker]]
 - [[Backtesting in MT4]]
 
-### Optimization
+#### Optimization
 
 - [[Optimization hints]]
 
-### Advanced
+### Development
 
 - [[Compilation]]
 
