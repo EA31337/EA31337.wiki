@@ -6,9 +6,11 @@ Welcome to the EA31337 wiki pages!
 - [[Features]]
 - [[Best practices]]
 - [[IMPORTANT NOTES]]
+
+### Setup
+
 - [[Installation]]
 - [[Input parameters]]
-- [[FAQ: Frequently Asked Questions|FAQ]]
 
 ### Settings/Inputs
 
@@ -34,6 +36,7 @@ Welcome to the EA31337 wiki pages!
 
 ### Support
 
+- [[FAQ: Frequently Asked Questions|FAQ]]
 - [Discussions](https://github.com/EA31337/EA31337/discussions)
 - [Issues](https://github.com/EA31337/EA31337/issues)
 
