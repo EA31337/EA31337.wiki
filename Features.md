@@ -19,3 +19,7 @@ List of EA31337 trading robot features:
 - **Real-Time Market Analysis**: Uses real-time data for decision-making in trades.
 - **Risk Management**: Offers tools to manage trading risks effectively.
 - **Technical Analysis**: Implements various strategies based on technical indicators.
+
+----
+
+Read next: [[Before you start]]
