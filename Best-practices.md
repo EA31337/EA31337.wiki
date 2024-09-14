@@ -12,6 +12,8 @@
 - **Test Withdrawals**: Early on, test the withdrawal process to ensure it's smooth, even with small amounts.
 - **Trading Options**: Use brokers that allow micro lots and hedging.
 
+At EA31337 we do not recommend any specific brokers at this point. Use appropriate comparison websites.
+
 ## General recommendations
 
 - **Caution**: Remember, Forex trading can lead to rapid losses due to its high liquidity and volatility.
