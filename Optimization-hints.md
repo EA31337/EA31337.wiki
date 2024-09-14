@@ -35,7 +35,9 @@ All trades along the test should be equal as possible, so they're not dependent 
 - When you've less than 1 trade per day on average (especially on minute-based signals), that's a bad sign. Either your market data that you're using to test is not reliable, or you've enabled too many filters. In this case results can be not reliable.
 - When your optimization tests are too slow, try to split into smaller parts. For quicker runs, try to use _1 minute OHLC_/_Control points_ modelling (not recommended) to have some rough idea which param values are better, but the results could not be reliable.
 
-## Optimizing EA31337
+## Optimization
+
+- **Avoid Over-Optimization**: Ensure that backtesting does not result in an over-optimized EA that performs exceptionally on historical data but fails in real-time trading. Use walk-forward optimization to test the EA's robustness.
 
 Read more at:
 
