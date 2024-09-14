@@ -6,6 +6,7 @@ Welcome to the EA31337 wiki pages!
 - [[Features]]
 - [[Best practices]]
 - [[IMPORTANT NOTES]]
+- [[Disclaimer and Risk Warnings]]
 
 ### Setup
 
