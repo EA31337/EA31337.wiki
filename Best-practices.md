@@ -3,13 +3,13 @@
 - **Invest Wisely**: Start with smaller investments; scale up only when satisfied with performance.
 - **Platform Preference**: Prefer brokers supporting MetaTrader 5 for its enhanced reliability over MetaTrader 4.
 - **Research**: Check broker reviews on platforms like Trustpilot or Forex Peace Army (FPA) before investing.
-- **Select**: Opt for brokers with consistently low spreads and no manipulative trade interventions.
-- **Security**: Never share your account credentials. Keep them secure.
-- **Test Withdrawals**: Early on, test the withdrawal process to ensure it's smooth, even with small amounts.
-- **Trading Options**: Use brokers that allow micro lots and hedging.
 - **Reputation**: Stick to well-established and reputable brokers.
 - **Regulation**: Only use brokers regulated by recognized authorities like the FCA or equivalent.
 - **Scam Awareness**: Be vigilant about potential scam brokers.
+- **Security**: Never share your account credentials. Keep them secure.
+- **Select**: Opt for brokers with consistently low spreads and no manipulative trade interventions.
+- **Test Withdrawals**: Early on, test the withdrawal process to ensure it's smooth, even with small amounts.
+- **Trading Options**: Use brokers that allow micro lots and hedging.
 
 ## General recommendations
 
