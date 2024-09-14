@@ -6,7 +6,7 @@ Please trade responsively and follow the following safety hints to avoid any sur
 
 ### Risk
 
-- Never increase any lots or risk criteria if your trading is going well as EA will do that gradually as your balance increases.
+- Do not increase any lot sizes or higher risk ratio manually if your trading is going well. EA will do that gradually as your final balance increases. Especially when the market seems to be calm, don't increase it. Forex is like a ticking bomb, it's always silent before the explosion.
 - Always backtest the current settings for few weeks or so before using them in real trading.
 
 ### Manual trading
