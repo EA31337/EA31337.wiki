@@ -22,4 +22,4 @@ List of EA31337 trading robot features:
 
 ----
 
-Read next: [[Before you start]]
+Read next: [[Important notes]]
