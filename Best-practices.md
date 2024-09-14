@@ -19,6 +19,7 @@ Please read these recommended guidelines:
 - Do not increase any lot size or risk criteria if your tradings are going well.
 - While running on live, keep monitoring your account (e.g. for any
   warnings/errors in the logs).
+- Manage your expectations by setting realistic goals.
 - Stay patient for opportunities matching strategy conditions.
 
 ----
