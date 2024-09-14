@@ -6,7 +6,7 @@ Recommendations when dealing with Forex brokers:
 - Choose a broker with steady, low spreads and no trade interventions.
 - Do not invest 100% of your funds, start small. Once you're happy, add more.
 - Do not share your broker's account credentials with anyone. Keep it safe.
-- Ideally use broker with support for MetaTrader 5 over 4.
+- Ideally use broker with support for MetaTrader 5 over 4 for more reliability.
 - Test withdrawal procedure with your broker as soon as you can to avoid surprises. Even for small amounts.
 - Use a broker permitting micro lots and hedged positions.
 - Use only established and well-known brokers.
@@ -33,10 +33,11 @@ Please read the following general recommendations related to running EA (Expert 
 - Demo trade any new configuration for weeks before going live.
 - Do not change random parameters or strategies without backtesting EA again.
 - Do not increase any lot size or risk criteria if your tradings are going well.
+- Do not run EA on laptop or PC which you need to shutdown every night.
+  You need to run it on a VPS (Virtual Private Server) for reliable 24/7 operation.
 - Invest time in understanding functionality before use.
   [[Test thoroughly|Home#testing]].
 - Rigorously backtest parameter changes prior to committing capital.
-- Run EA on a VPS (Virtual Private Server) for reliable 24/7 operation.
 - Start small to evaluate performance holistically, then size wisely.
 - While running on live, keep monitoring your account (e.g. for any
   warnings/errors in the logs) if everything works as expected.
