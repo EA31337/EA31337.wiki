@@ -1,13 +1,16 @@
-# Compilation for Windows
+## Compilation for Windows
 
-## Requirements
+Please note, that you don't need to compile the project to be able to run it, you can use EX binary files instead.
+You may want to consider EA compilation only if you want to dive into the source code and do some modifications such as adding new indicators or strategies or simply to debug it to see how it works.
+
+### Requirements
 
 - Download and install MetaEditor (part of [MetaTrader](https://www.metatrader5.com/) platform).
 - Download and install [Git client](https://git-scm.com/download) (alternatively [GitHub Desktop](https://desktop.github.com/) app).
 
-## Steps
+### Steps
 
-### Method using Git GUI
+#### Method using Git GUI
 
 To compile the project, follow these steps:
 
@@ -72,7 +75,7 @@ To compile the specific version of the project, use git to checkout the right ve
 
     For example, when using symbolic links, files in include's folder should be automatically updated. Otherwise you need to copy required dependencies manually.
 
-## Troubleshooting
+### Troubleshooting
 
 > '=' - object required or structure have objects and cannot be copied
 
