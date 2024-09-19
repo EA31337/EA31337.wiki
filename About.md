@@ -5,26 +5,34 @@ designed for the MetaTrader 4 and 5 (MT4/MT5) platforms.
 
 ## About the project
 
-The project consists of four variants of Expert Advisors (EAs):
-Lite, Advanced, Rider and Elite, each with a distinct approach
-to market analysis and trading strategy.
+EA31337 provides a comprehensive framework for traders
+to develop, test, and automate their trading strategies.
+
+It leverages the capabilities of MetaTrader platforms,
+including the MQL programming language, backtesting, optimization,
+and automation features for executing trading robots.
+
+The aim of the project is to implement a wide array of technical analysis strategies
+and custom indicators, facilitating the development of robust trading systems.
 
 At its core, EA offers the simultaneous execution of hundreds of trading
 strategies across multiple timeframes analyzing the market
 based on the implemented technical indicators and trading conditions.
 
-The aim is to implement a wide array of technical analysis strategies
-and custom indicators, facilitating the development of robust trading systems.
+The project consists of four variants of Expert Advisors (EAs):
+Lite, Advanced, Rider and Elite, each with a distinct approach
+to market analysis and trading strategy.
 
-EA31337 provides a comprehensive framework for traders
-to develop, test, and automate their trading strategies.
-It leverages the capabilities of MetaTrader platforms,
-including the MQL programming language, backtesting, optimization,
-and automation features for executing trading robots.
+While EA (Expert Advisor) algorithm aims to detect optimal market conditions
+for entries, no automated process can be perfect or account
+for evolving future conditions.
 
 Traders can experiment with various combinations of technical indicators,
 risk management rules, and money management plans, tailoring the EA
 to their specific needs without needing to code everything from scratch.
+
+This open-source project is freely available for education and research
+purposes.
 
 The source code, compatible with both MQL4 and MQL5,
 allows for seamless operation on both MetaTrader 4 and 5 platforms.
