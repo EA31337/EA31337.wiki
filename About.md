@@ -40,10 +40,24 @@ This compatibility makes robot a popular choice among retail traders
 and coding enthusiasts interested in researching and deploying
 automated Forex trading strategies.
 
+Ongoing development continues to enhance EA's logic across long time
+horizons, but no automated system can be perfect or complete. There are
+always improvements to make and market dynamics shift over time.
+
 It is an ongoing open-source project that invites contributions
 and enhancements from both coders and traders.
 This collaborative approach ensures continuous improvement
 and innovation in trading strategies.
+
+Time invested understanding this tool can provide the knowledge to combine
+validated concepts with your own evolving methodology when deploying for live
+trading.
+
+It is up to traders to apply, analyze, backtest, refine, and automate their
+own defined strategies.
+
+We simply provide this project in good faith to support experienced traders
+on their ongoing journeys.
 
 ----
 
