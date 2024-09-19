@@ -23,7 +23,7 @@ At EA31337 we do not recommend any specific brokers at this point. Use appropria
 
 ## EA recommendations
 
-- **Backtesting**: Rigorously backtest parameter changes prior to committing capital. Always backtest with your broker's data using variable spreads.
+- **Backtesting**: Rigorously backtest parameter changes prior to committing capital. Caution is advised when forward testing or going live, as past results are no guarantee of future performance. Always backtest with your broker's data using variable spreads.
 - **Demo Testing**: Run new configurations in demo accounts for weeks before live trading.
 - **Education**: Invest time in learning EA functionalities before use.
 - **EA Conflicts**: Avoid running multiple EAs on the same account to prevent interference.
