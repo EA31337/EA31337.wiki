@@ -33,6 +33,7 @@ At EA31337 we do not recommend any specific brokers at this point. Use appropria
 - **Optimization**: By default EA31337 is optimized for EURUSD; other pairs or different parameters require separate optimization.
 - **Performance Review**: If an EA underperforms for weeks, reassess settings and re-optimize.
 - **Position Sizing**: Use default EA's auto-position sizing to allow organic growth with your account.
+- **Research**: We invite you to explore the possibilities through self-directed research and simulated testing.
 - **Parameter Changes**: Avoid changing EA settings without thorough backtesting.
 - **Regular Updates**: Keep your EAs updated. Developers often release updates to improve performance or fix bugs.
 - **Risk Management**: Resist increasing lot sizes or risk parameters during winning streaks.
