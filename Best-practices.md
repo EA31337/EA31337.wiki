@@ -18,7 +18,7 @@ At EA31337 we do not recommend any specific brokers at this point. Use appropria
 
 - **Caution**: Remember, Forex trading can lead to rapid losses due to its high liquidity and volatility.
 - **Patience**: Avoid rushing into trades; patience often leads to better outcomes.
-- **Realistic Goals**: Set achievable trading goals to manage expectations.
+- **Realistic Goals**: Set achievable trading goals to manage expectations. Thoughtful effort spent learning can provide the knowledge to employ it successfully as part of a wise trading approach.
 - **Opportunity**: Wait for clear opportunities that match your trading strategy.
 
 ## EA recommendations
