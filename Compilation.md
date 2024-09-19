@@ -23,7 +23,7 @@ To compile the project, follow these steps:
 
     <sup>Note: For older versions (<v1.076), you also need to clone `https://github.com/EA31337/EA31337-classes` repository into _MQL?/Include_ folder (similar as above). Make sure you checkout the same version for both repositories.</sup>
 
-7. If you've got any problems, check _Troubleshooting_ section below, raise an issue, or ask at [@EA31337](https://t.me/EA31337).
+7. If you've got any problems, check _Troubleshooting_ section below or raise an issue.
 
 ### Method using Git Bash
 
@@ -33,17 +33,11 @@ To compile the project, follow these steps:
 
         git clone --recursive https://github.com/EA31337/EA31337
 
-4. Now go to _Include_ folder (same level as _Experts_), open _Git Bash_ and type:
+4. Now open `Experts/EA31337/src/EA31337.mq5` and hit Compile button.
 
-        git clone https://github.com/EA31337/EA31337-classes
+    <sup>Note: For MQL4, open `EA31337.mq4` file instead.</sup>
 
-5. For older versions below v1.076, make the following symbolic link by typing (so both folders are in sync while changing):
-
-        ln -vs ../Experts/EA31337/src/include/EA31337 .
-
-6. Now open _Experts/EA31337/src/EA31337.mq4_ and compile.
-
-7. If you've got any problems, check _Troubleshooting_ section below, raise an issue, or ask at [@EA31337](https://t.me/EA31337).
+5. If you've got any problems, check _Troubleshooting_ section below or raise an issue.
 
 ### General method
 
@@ -57,9 +51,9 @@ To compile the project, you need to
 
 1. Symlink or copy _src/include/EA31337_ folder into _MQL4/Include_ folder.
 1. Clone [`EA31337-classes`](https://github.com/EA31337/EA31337-classes) repository into _MQL4/Include_ folder.
-1. Open the main `EA31337.mq4` file in *MetaEditor* and compile.
+1. Open the main `EA31337.mq5` file in *MetaEditor* and hit Compile button.
 
-    <sup>Note: For MQL5, rename or copy the file to have `.mq5` extension.</sup>
+    <sup>Note: For MQL4, open `EA31337.mq4` file instead.</sup>
 
 1. In some cases (different branches/versions), you may also need to clone [`EA31337-strategies`](https://github.com/EA31337/EA31337-strategies) into _src/include/EA_ folder.
 
