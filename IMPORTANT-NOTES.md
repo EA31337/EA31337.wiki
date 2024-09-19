@@ -5,16 +5,18 @@ Please trade responsively and follow the following safety hints to avoid any sur
 - **Do not expect this or any EA to solve your financial problems, it won't.** No system, including this EA, is the "holy grail" of trading; it's a tool that requires understanding, strategy, and risk management to potentially yield success. Remember, Forex is the world's largest financial market, where you're up against the largest banks and seasoned professionals.
 - **Do not invest money you cannot afford to lose.**
 - **Familiarize yourself with the EA** and its settings. This isn't a 'set and forget' tool. Understanding how to operate it is crucial, akin to learning how to drive a high-performance car.
+- **Test before use.** We strongly recommend taking time to backtest thoroughly first across different scenarios, and demo trade for several weeks (do not rush), to deeply understand understand functionality and performance before risking any capital.
 
 ### Risk Management
 
 - **Always conduct backtesting** with current settings for several weeks before transitioning to live trading.
 - **Avoid manual trading** if you lack experience or struggle with trading stress. Let the EA handle the trades unless you're confident in your skills.
 - **Resist manually increasing lot sizes or risk settings** even during successful streaks. The EA will adjust these as your balance grows. Remember, Forex markets can be deceptively calm before volatile movements.
+- **Realistic expectations are important.** With sensible goals, hard work educating yourself, and risk management awareness - tools like this can assist skilled traders in developing their own methodologies.
 
 ### Backtesting & Optimization
 
-- **Backtest results are not future predictions.** They are for risk management and strategy adaptability analysis. It demonstrates how well EA can manage the risk and adjust to different market conditions in general.
+- **Backtest results are not future predictions.** They are for risk management and strategy adaptability analysis. It demonstrates how well EA can manage the risk and adjust to different market conditions in general. Past results are no guarantee of future performance.
 - **Backtest results can vary.** The outcomes depend on various factors: account leverage, deposit, broker's spread and commissions, contract/lot sizes, symbol's parameters like EURUSD and many more.
 - **Higher market spreads can lead to more losses**, especially during volatility when spreads might widen. Optimal spread is 1 pip or less, with a maximum of 2 pips for viable trading. Spreads can be broker specific.
 - **MetaTrader 4 Backtesting**: Use the M1 timeframe for backtesting to process more data points. Otherwise use MetaTrader 5 for better backtest reliability.
